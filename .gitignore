@@ -4,3 +4,5 @@ venv/
 .env
 *.db
 .DS_Store
+data/chroma/
+.github/workflows/

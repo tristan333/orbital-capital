@@ -158,6 +158,7 @@ def main():
     parser.add_argument("--collect-only", action="store_true", help="Only collect data")
     parser.add_argument("--briefing-only", action="store_true", help="Only generate briefing")
     parser.add_argument("--ingest-filings", action="store_true", help="Download & index SEC filings for RAG")
+    parser.add_argument("--export", action="store_true", help="Export data for dashboard (docs/data.json)")
     parser.add_argument("--rag-stats", action="store_true", help="Show vector store statistics")
     parser.add_argument("--stats", action="store_true", help="Show database stats")
     parser.add_argument("--company", type=str, help="Deep dive on a company")
@@ -183,6 +184,11 @@ def main():
                 print(f"  Companies: {', '.join(stats['company_list'])}")
         except ImportError:
             print("RAG not available. Run: pip install chromadb edgartools")
+        return
+    
+    if args.export:
+        from src.export import export_dashboard_data
+        export_dashboard_data(days=args.days)
         return
     
     if args.ingest_filings:

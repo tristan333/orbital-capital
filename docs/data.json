@@ -1,0 +1,1024 @@
+{
+  "generated_at": "2026-02-24T00:12:50.465791",
+  "period": {
+    "start": "2026-01-25",
+    "end": "2026-02-24",
+    "days": 30
+  },
+  "totals": {
+    "sbir_count": 0,
+    "sbir_total_funding": 0,
+    "federal_count": 590,
+    "federal_total_funding": 155586789629.74997,
+    "edgar_count": 103,
+    "avg_federal_award": 263706423.10127112
+  },
+  "briefing_markdown": "# Orbital Capital Intelligence Briefing\n**Period:** 2026-01-25 to 2026-02-24\n**Generated:** 2026-02-24 00:04\n**Version:** v3 (entity-resolved, analytics-driven, RAG-enhanced)\n\n---\n\n# Intelligence Briefing: January 25 - February 24, 2026\n\n## Executive Summary\n\nNASA's massive infrastructure investments dominated this period, with $108.2B in total agency spending reflecting accelerated commitment to human spaceflight capabilities and deep space exploration. The standout signal: Boeing secured $36.5B across just 7 awards, including a $22.3B International Space Station contract, while traditional defense primes showed unusually concentrated cross-source activity. Multiple major contractors are simultaneously receiving large federal awards and filing SEC documents, suggesting coordinated capital deployment or strategic shifts.\n\n## Key Contract Awards\n\n**Boeing ($36.5B)** captured the largest share with critical space infrastructure contracts, including the $22.3B ISS award and $10.4B for Ares I upper stage manufacturing. This represents Boeing's renewed positioning as NASA's primary human spaceflight partner.\n\n**Lockheed Martin ($21.2B)** secured the $15.5B Orion crew vehicle contract and $2B for next-generation weather satellites, solidifying its role in both human exploration and Earth observation missions.\n\n**Fluor Marine Propulsion ($13.5B)** received the largest single Department of Energy award for naval nuclear laboratory operations, indicating sustained commitment to nuclear propulsion capabilities.\n\n**CalTech/JPL ($15.5B)** across 64 awards demonstrates NASA's continued reliance on the lab for flagship science missions, including $2.9B for Europa Clipper and $1.6B for Mars Sample Return.\n\n## Cross-Source Intelligence\n\n**High-confidence simultaneous activity across multiple government systems:**\n\n**Lockheed Martin** ($21.2B contracts + SEC filing) - The filing intelligence reveals ongoing integration challenges and technology investments to meet customer requirements, aligning with their massive Orion contract award.\n\n**Leidos** ($12.7B contracts + SEC filing) - Their $3.1B Antarctic program contract and multiple GSA awards coincide with SEC filings showing $187M in company-funded R&D, up from $150M previously, indicating aggressive capability expansion.\n\n**Northrop Grumman** ($7.9B contracts + 2 SEC filings) - The $4.4B Ares I-X contract award matches SEC disclosures about long-term government contract revenue recognition practices, suggesting coordinated program planning.\n\n**Firefly Aerospace** ($424M contracts + 2 SEC filings) represents the strongest emerging player signal - significant government awards coupled with multiple SEC activities indicates potential public market preparation or major capital raising.\n\n## SBIR/STTR Pipeline\n\nNo SBIR awards recorded this period. This absence is notable given the typically steady flow of early-stage R&D contracts and may indicate data collection lag or concentrated focus on production-stage contracts.\n\n## SEC Filing Signals\n\n**AeroVironment and Kratos Defense** both filed on February 23rd with Space Force keyword matches, suggesting coordinated activity in military space sectors. **BWX Technologies** filing matched \"Maxar\" keywords, potentially signaling involvement in space nuclear propulsion given BWX's reactor expertise. **Nano Nuclear Energy's** SBIR Phase III match indicates progression from R&D to operational deployment phase.\n\n## Unknown Companies to Watch\n\n**Fluor Marine Propulsion LLC** - The $13.5B DOE award for naval nuclear operations represents a massive unknown entity worth immediate investigation. This could signal major nuclear propulsion program expansion.\n\n**Amentum Technology** - $1.9B NASA engineering services contract from a relatively unknown contractor suggests either a rebranding of existing capability or emergence of new prime contractor.\n\n**Bechtel National** - $1.6B for SLS Mobile Launcher 2 construction indicates NASA's commitment to sustained lunar mission infrastructure beyond current Artemis timeline.\n\n## Watch List\n\n1. **Monitor Boeing's ISS transition strategy** - The $22.3B award suggests extended ISS operations beyond 2030, contradicting previous deorbit plans. Track subsequent NASA announcements on commercial station transition timing.\n\n2. **Track Fluor Marine Propulsion entity resolution** - This $13.5B recipient needs immediate corporate structure analysis to understand naval nuclear program expansion implications.\n\n3. **Follow Firefly Aerospace's dual-track activity** - The combination of significant federal contracts and multiple SEC filings suggests either IPO preparation or major acquisition activity requiring close monitoring.",
+  "top_recipients": [
+    {
+      "entity": "Boeing",
+      "total_funding": 36463239609.25,
+      "award_count": 7,
+      "top_awards": [
+        {
+          "amount": 22325878874.09,
+          "description": "INTERNATIONAL SPACE STATION",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 10399228680.0,
+          "description": "PROVIDE DEVELOPMENTAL HARDWARE AND TEST ARTICLES, AND MANUFACTURE AND ASSEMBLE ARES I UPPER STAGES. ",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 2297843189.0,
+          "description": "SPACE LAUNCH SYSTEM (SLS) STAGES PRODUCTION AND EVOLUTION CONTRACT (SPEC)",
+          "agency": "National Aeronautics and Space Administration"
+        }
+      ]
+    },
+    {
+      "entity": "Lockheed Martin",
+      "total_funding": 21156384266.930004,
+      "award_count": 22,
+      "top_awards": [
+        {
+          "amount": 15502629330.37,
+          "description": "TAS::80 0124::TAS DESIGN, DEVELOPMENT, TEST&EVALUATION OF PROJECT ORION",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 2032336134.57,
+          "description": "THE GOVERNMENT IS PROCURING THE NEXT-GENERATION GEOSTATIONARY OPERATIONAL ENVIRONMENTAL SATELLITES (",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 487419360.77,
+          "description": "WA-10-03770-- INCREMENTAL FUNDING -  NEXTGEN HD TRAJECTORY MGMT-ARRIVAL TACTICAL FLOW_TBFM_ PROGRAM ",
+          "agency": "Federal Aviation Administration"
+        }
+      ]
+    },
+    {
+      "entity": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "total_funding": 15528294028.219997,
+      "award_count": 64,
+      "top_awards": [
+        {
+          "amount": 2924898288.98,
+          "description": "EUROPA CLIPPER PROJECT  THE CONTRACT IS THE SPONSORING AGREEMENT BETWEEN THE NATIONAL AERONAUTICS AN",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 1588516202.0,
+          "description": "MARS SAMPLE RETURN (MSR) PROGRAM - PHASE A 40-108270",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 1368471507.34,
+          "description": "DEEP SPACE NETWORK (DSN)  THE CONTRACT IS THE SPONSORING AGREEMENT BETWEEN THE NATIONAL AERONAUTICS ",
+          "agency": "National Aeronautics and Space Administration"
+        }
+      ]
+    },
+    {
+      "entity": "FLUOR MARINE PROPULSION, LLC",
+      "total_funding": 13469544020.88,
+      "award_count": 1,
+      "top_awards": [
+        {
+          "amount": 13469544020.88,
+          "description": "MANAGEMENT AND OPERATION OF THE NAVAL NUCLEAR LABORATORY AND NAVAL NUCLEAR PROPULSION PROGRAM SUPPOR",
+          "agency": "Department of Energy"
+        }
+      ]
+    },
+    {
+      "entity": "Leidos",
+      "total_funding": 12677179340.779999,
+      "award_count": 51,
+      "top_awards": [
+        {
+          "amount": 3080759041.82,
+          "description": "SCIENCE OPERATION AND MAINTENANCE SUPPORT FOR THE UNITED STATES ANTARCTIC PROGRAM",
+          "agency": "National Science Foundation"
+        },
+        {
+          "amount": 987222895.0,
+          "description": "MILITARY AND FAMILY LIFE COUNSELING. REQUIREMENT FOR WORLDWIDE NON MEDICAL CONFIDENTIAL COUNSELING S",
+          "agency": "Federal Acquisition Service"
+        },
+        {
+          "amount": 964758863.0,
+          "description": "RESEARCH SUPPORT SERVICES (RSS)",
+          "agency": "Department of Energy"
+        }
+      ]
+    },
+    {
+      "entity": "General Dynamics",
+      "total_funding": 10021065213.509998,
+      "award_count": 62,
+      "top_awards": [
+        {
+          "amount": 1495892089.85,
+          "description": "GLOBAL SECURITY ENGINEERING&SUPPLY CHAIN SERVICES.",
+          "agency": "Department of State"
+        },
+        {
+          "amount": 805003438.7,
+          "description": "AWARD OF TASK ORDER 47QFCA210051-NAWCAD WOLF SHIP AND AIR C5ISR SYSTEMS SUPPORT",
+          "agency": "Federal Acquisition Service"
+        },
+        {
+          "amount": 583600327.66,
+          "description": "ENTERPRISE MISSION INFORMATION TECHNOLOGY SERVICES (EMITS)",
+          "agency": "Federal Acquisition Service"
+        }
+      ]
+    },
+    {
+      "entity": "Northrop Grumman",
+      "total_funding": 7886596482.609999,
+      "award_count": 19,
+      "top_awards": [
+        {
+          "amount": 4418184857.0,
+          "description": "FIRST DDT AND E, ARES I-X, AND FLIGHT TESTS.  FIRST STAGE WILL BE A FIVE SEGMENT, SOLID ROCKET BOOST",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 1551196233.03,
+          "description": "IGF::OT::IGF NEXTSTEP NRA AWARD.  THIS NEXTSTEP CONTRACT BUILDS UPON THE SUCCESS OF COMMERCIAL ORBIT",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 584348959.78,
+          "description": "THE CONTRACTOR SHALL PROVIDE ALL PERSONNEL, FACILITIES, EQUIPMENT, MATERIAL, AND SERVICES NECESSARY ",
+          "agency": "National Aeronautics and Space Administration"
+        }
+      ]
+    },
+    {
+      "entity": "SpaceX",
+      "total_funding": 6471714861.45,
+      "award_count": 4,
+      "top_awards": [
+        {
+          "amount": 3029850123.69,
+          "description": "IGF::OT::IGF THE COMMERCIAL CREW PROGRAM (CCP) COMMERCIAL CREW TRANSPORTATION CAPABILITY (CCTCAP) CO",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 3016031393.62,
+          "description": "WORK REQUIRED FOR THE DESIGN, DEVELOPMENT, MANUFACTURE, TEST, LAUNCH, DEMONSTRATION, AND ENGINEERING",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 425568844.14,
+          "description": "DESIGN, DEVELOP, MANUFACTURE, TEST, INTEGRATE, ACHIEVE NASA ACCEPTANCE, DELIVER, AND SUSTAIN ITS UNI",
+          "agency": "National Aeronautics and Space Administration"
+        }
+      ]
+    },
+    {
+      "entity": "Aerojet Rocketdyne",
+      "total_funding": 3468683253.91,
+      "award_count": 2,
+      "top_awards": [
+        {
+          "amount": 3184518882.49,
+          "description": "IGF::CT::IGF  RS-25 PRODUCTION RESTART TO BE UNDERTAKEN BY THE CONTRACTOR IN SUPPORT OF PROVIDING SI",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 284164371.42,
+          "description": "EXPLORATION UPPER STAGE ENGINES  MSFC WILL PROCURE TEN (10) RL10 FLIGHT ENGINES FROM AEROJET ROCKETD",
+          "agency": "National Aeronautics and Space Administration"
+        }
+      ]
+    },
+    {
+      "entity": "RTX (Raytheon)",
+      "total_funding": 3121052668.6100006,
+      "award_count": 19,
+      "top_awards": [
+        {
+          "amount": 1223917225.67,
+          "description": "ENGINEERING SERVICES AND DEVELOPMENT LEADING TO THE DELIVERY OF THE VISIBLE INFRARED IMAGER RADIOMET",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 418348696.78,
+          "description": "THIS CONTRACT IS AWARDED UNDER THE RADAR SYSTEM REPLACEMENT QUALIFIED SYSTEM LIST, ESTABLISHED IN AL",
+          "agency": "Federal Aviation Administration"
+        },
+        {
+          "amount": 252766462.78,
+          "description": "EARTH OBSERVING SYSTEM DATA AND INFORMATION SYSTEM (EOSDIS) EVOLUTION AND DEVELOPMENT (EED)-3 EOSDIS",
+          "agency": "National Aeronautics and Space Administration"
+        }
+      ]
+    },
+    {
+      "entity": "L3Harris",
+      "total_funding": 2479910395.22,
+      "award_count": 9,
+      "top_awards": [
+        {
+          "amount": 1035791035.0,
+          "description": "TAS::80 0122::TAS DEVELOPMENT, MANUFACTURING AND SUPPORT TO WEATHER OBSERVING INSTRUMENT",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 372589497.0,
+          "description": "OPTICAL TELESCOPE ASSEMBLY (OTA) THIS CONTRACT PROVIDES FOR ALL EFFORTS AND RESPONSIBILITIES FOR THE",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 340955638.0,
+          "description": "GEOXO IMAGER (GXI) INSTRUMENT IMPLEMENTATION",
+          "agency": "National Aeronautics and Space Administration"
+        }
+      ]
+    },
+    {
+      "entity": "FERMI FORWARD DISCOVERY GROUP, LLC",
+      "total_funding": 1965903038.23,
+      "award_count": 1,
+      "top_awards": [
+        {
+          "amount": 1965903038.23,
+          "description": "MANAGEMENT AND OPERATING CONTRACT FOR THE FERMI NATIONAL ACCELERATOR LABORATORY (FNAL)",
+          "agency": "Department of Energy"
+        }
+      ]
+    },
+    {
+      "entity": "AMENTUM TECHNOLOGY, INC.",
+      "total_funding": 1870896808.85,
+      "award_count": 1,
+      "top_awards": [
+        {
+          "amount": 1870896808.85,
+          "description": "ENGINEERING SERVICES AND SCIENCE CAPABILITY AUGMENTATION (ESSCA)",
+          "agency": "National Aeronautics and Space Administration"
+        }
+      ]
+    },
+    {
+      "entity": "Blue Origin",
+      "total_funding": 1715998934.41,
+      "award_count": 3,
+      "top_awards": [
+        {
+          "amount": 1706947161.41,
+          "description": "RAPID DDT&E AND DEMONSTRATION OF S SUSTAINABLE HUMAN LANDING SYSTEM INTEGRATED LANDER.",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 4664767.0,
+          "description": "NASA LAUNCH SERVICES (NLS) II CONTRACT",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 4387006.0,
+          "description": "THE OBJECTIVE OF THIS STUDY IS TO DEVELOP AND ASSESS A VARIETY OF END-TO-END LOGISTICS AND MOBILITY ",
+          "agency": "National Aeronautics and Space Administration"
+        }
+      ]
+    },
+    {
+      "entity": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+      "total_funding": 1635486087.0,
+      "award_count": 5,
+      "top_awards": [
+        {
+          "amount": 1174108417.0,
+          "description": "DRAGONFLY EXTENDED PHASE B MISSION UNDER 80MSFC20D0004 AEROSPACE RESEARCH, DEVELOPMENT AND ENGINEERI",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 396578412.0,
+          "description": "INTERSTELLAR MAPPING AND ACCELERATION PROBE (IMAP) PHASE CD",
+          "agency": "National Aeronautics and Space Administration"
+        },
+        {
+          "amount": 42002342.0,
+          "description": "TO DEVELOP RITCA AS AN ONLINE AND MOBILE PHONE-BASED APPLICATION. RITCA WILL  SERVE AS A DISASTER RE",
+          "agency": "Office of Assistant Secretary for Preparedness and Response"
+        }
+      ]
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "National Aeronautics and Space Administration",
+      "total_funding": 108238376344.29004,
+      "award_count": 222
+    },
+    {
+      "agency": "Department of Energy",
+      "total_funding": 18181299142.13,
+      "award_count": 10
+    },
+    {
+      "agency": "General Services Administration",
+      "total_funding": 8925963507.420013,
+      "award_count": 134
+    },
+    {
+      "agency": "Department of Transportation",
+      "total_funding": 5949739801.43,
+      "award_count": 35
+    },
+    {
+      "agency": "National Science Foundation",
+      "total_funding": 3080759041.82,
+      "award_count": 1
+    },
+    {
+      "agency": "Department of Homeland Security",
+      "total_funding": 2749998696.0300007,
+      "award_count": 43
+    },
+    {
+      "agency": "Department of Health and Human Services",
+      "total_funding": 2463965208.33,
+      "award_count": 28
+    },
+    {
+      "agency": "Department of State",
+      "total_funding": 1750897245.6299994,
+      "award_count": 8
+    }
+  ],
+  "cross_source_signals": [
+    {
+      "entity": "Lockheed Martin",
+      "sources": [
+        "USAspending",
+        "EDGAR"
+      ],
+      "source_count": 2,
+      "federal_total": 21156384266.930004,
+      "sbir_total": 0,
+      "edgar_filings": 1
+    },
+    {
+      "entity": "Leidos",
+      "sources": [
+        "USAspending",
+        "EDGAR"
+      ],
+      "source_count": 2,
+      "federal_total": 12677179340.779999,
+      "sbir_total": 0,
+      "edgar_filings": 1
+    },
+    {
+      "entity": "General Dynamics",
+      "sources": [
+        "USAspending",
+        "EDGAR"
+      ],
+      "source_count": 2,
+      "federal_total": 10021065213.509998,
+      "sbir_total": 0,
+      "edgar_filings": 1
+    },
+    {
+      "entity": "Northrop Grumman",
+      "sources": [
+        "USAspending",
+        "EDGAR"
+      ],
+      "source_count": 2,
+      "federal_total": 7886596482.609999,
+      "sbir_total": 0,
+      "edgar_filings": 2
+    },
+    {
+      "entity": "RTX (Raytheon)",
+      "sources": [
+        "USAspending",
+        "EDGAR"
+      ],
+      "source_count": 2,
+      "federal_total": 3121052668.6100006,
+      "sbir_total": 0,
+      "edgar_filings": 2
+    },
+    {
+      "entity": "L3Harris",
+      "sources": [
+        "USAspending",
+        "EDGAR"
+      ],
+      "source_count": 2,
+      "federal_total": 2479910395.22,
+      "sbir_total": 0,
+      "edgar_filings": 3
+    },
+    {
+      "entity": "Firefly Aerospace",
+      "sources": [
+        "USAspending",
+        "EDGAR"
+      ],
+      "source_count": 2,
+      "federal_total": 423820341.95,
+      "sbir_total": 0,
+      "edgar_filings": 2
+    },
+    {
+      "entity": "Palantir",
+      "sources": [
+        "USAspending",
+        "EDGAR"
+      ],
+      "source_count": 2,
+      "federal_total": 70731243.64000003,
+      "sbir_total": 0,
+      "edgar_filings": 2
+    },
+    {
+      "entity": "Redwire",
+      "sources": [
+        "USAspending",
+        "EDGAR"
+      ],
+      "source_count": 2,
+      "federal_total": 35015838.519999996,
+      "sbir_total": 0,
+      "edgar_filings": 1
+    },
+    {
+      "entity": "Rocket Lab",
+      "sources": [
+        "USAspending",
+        "EDGAR"
+      ],
+      "source_count": 2,
+      "federal_total": 32894002.0,
+      "sbir_total": 0,
+      "edgar_filings": 2
+    },
+    {
+      "entity": "Planet Labs",
+      "sources": [
+        "USAspending",
+        "EDGAR"
+      ],
+      "source_count": 2,
+      "federal_total": 14691003.6,
+      "sbir_total": 0,
+      "edgar_filings": 5
+    },
+    {
+      "entity": "BlackSky",
+      "sources": [
+        "USAspending",
+        "EDGAR"
+      ],
+      "source_count": 2,
+      "federal_total": 178125.0,
+      "sbir_total": 0,
+      "edgar_filings": 1
+    }
+  ],
+  "sector_concentration": [
+    {
+      "sector": "Unknown",
+      "total_funding": 155586789629.74997,
+      "award_count": 590,
+      "top_companies": [
+        {
+          "name": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+          "awards": 64
+        },
+        {
+          "name": "General Dynamics",
+          "awards": 62
+        },
+        {
+          "name": "Leidos",
+          "awards": 51
+        }
+      ]
+    }
+  ],
+  "new_entrants": [
+    {
+      "name": "FLUOR MARINE PROPULSION, LLC",
+      "award_amount": 13469544020.88,
+      "agency": "Department of Energy",
+      "description": "MANAGEMENT AND OPERATION OF THE NAVAL NUCLEAR LABORATORY AND NAVAL NUCLEAR PROPULSION PROGRAM SUPPOR"
+    },
+    {
+      "name": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "award_amount": 2924898288.98,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "EUROPA CLIPPER PROJECT  THE CONTRACT IS THE SPONSORING AGREEMENT BETWEEN THE NATIONAL AERONAUTICS AN"
+    },
+    {
+      "name": "FERMI FORWARD DISCOVERY GROUP, LLC",
+      "award_amount": 1965903038.23,
+      "agency": "Department of Energy",
+      "description": "MANAGEMENT AND OPERATING CONTRACT FOR THE FERMI NATIONAL ACCELERATOR LABORATORY (FNAL)"
+    },
+    {
+      "name": "AMENTUM TECHNOLOGY, INC.",
+      "award_amount": 1870896808.85,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "ENGINEERING SERVICES AND SCIENCE CAPABILITY AUGMENTATION (ESSCA)"
+    },
+    {
+      "name": "BECHTEL NATIONAL, INC.",
+      "award_amount": 1550689354.01,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "DESIGN AND CONSTRUCTION OF THE NASA SPACE LAUNCH SYSTEM (SLS) MOBILE LAUNCHER 2 (ML2)."
+    },
+    {
+      "name": "BATTELLE SAVANNAH RIVER ALLIANCE, LLC",
+      "award_amount": 1465372665.46,
+      "agency": "Department of Energy",
+      "description": "SAVANNAH RIVER NATIONAL LABORATORY MANAGEMENT AND OPERATING (M&O) CONTRACT"
+    },
+    {
+      "name": "HAMILTON SUNDSTRAND SPACE SYSTEMS INTERNATIONAL, INC.",
+      "award_amount": 1407204745.1,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "EXTRAVEHICULAR SPACE OPERATIONS CONTRACT (ESOC)"
+    },
+    {
+      "name": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+      "award_amount": 1174108417.0,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "DRAGONFLY EXTENDED PHASE B MISSION UNDER 80MSFC20D0004 AEROSPACE RESEARCH, DEVELOPMENT AND ENGINEERI"
+    },
+    {
+      "name": "SCIENCE SYSTEMS AND APPLICATIONS, INC.",
+      "award_amount": 670568775.49,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "ELECTRICAL ENGINEERING SYSTEMS SERVICES THE PRINCIPAL PURPOSE OF THIS CONTRACT IS TO PROVIDE ELECTRI"
+    },
+    {
+      "name": "PARSONS GOVERNMENT SERVICES INC.",
+      "award_amount": 458415925.56,
+      "agency": "Federal Acquisition Service",
+      "description": "BOLD VENTURE"
+    }
+  ],
+  "edgar_filings": [
+    {
+      "company": "AeroVironment",
+      "form_type": "",
+      "filed_date": "2026-02-23",
+      "matched_keyword": "AeroVironment"
+    },
+    {
+      "company": "Kratos Defense",
+      "form_type": "",
+      "filed_date": "2026-02-23",
+      "matched_keyword": "\"space force\""
+    },
+    {
+      "company": "BWX Technologies",
+      "form_type": "",
+      "filed_date": "2026-02-20",
+      "matched_keyword": "Maxar"
+    },
+    {
+      "company": "Live Nation Entertainment, Inc.  (LYV)  (CIK 0001335258)",
+      "form_type": "",
+      "filed_date": "2026-02-19",
+      "matched_keyword": "Planet Labs"
+    },
+    {
+      "company": "ASP Isotopes Inc.  (ASPI)  (CIK 0001921865)",
+      "form_type": "",
+      "filed_date": "2026-02-19",
+      "matched_keyword": "\"defense innovation unit\""
+    },
+    {
+      "company": "Verisk Analytics, Inc.  (VRSK)  (CIK 0001442145)",
+      "form_type": "",
+      "filed_date": "2026-02-18",
+      "matched_keyword": "Rocket Lab"
+    },
+    {
+      "company": "Redwire",
+      "form_type": "",
+      "filed_date": "2026-02-17",
+      "matched_keyword": "Redwire"
+    },
+    {
+      "company": "Palantir",
+      "form_type": "",
+      "filed_date": "2026-02-17",
+      "matched_keyword": "Palantir"
+    },
+    {
+      "company": "VERDE RESOURCES, INC.  (VRDR)  (CIK 0001506929)",
+      "form_type": "",
+      "filed_date": "2026-02-17",
+      "matched_keyword": "\"SDA\""
+    },
+    {
+      "company": "Nano Nuclear Energy Inc.  (NNE)  (CIK 0001923891)",
+      "form_type": "",
+      "filed_date": "2026-02-17",
+      "matched_keyword": "\"SBIR Phase III\""
+    },
+    {
+      "company": "JBG SMITH Properties  (JBGS)  (CIK 0001689796)",
+      "form_type": "",
+      "filed_date": "2026-02-17",
+      "matched_keyword": "\"national security space\""
+    },
+    {
+      "company": "Profusa, Inc.  (PFSA, NVACW)  (CIK 0001859807)",
+      "form_type": "",
+      "filed_date": "2026-02-17",
+      "matched_keyword": "\"DARPA\""
+    },
+    {
+      "company": "Leidos",
+      "form_type": "",
+      "filed_date": "2026-02-17",
+      "matched_keyword": "\"space force\""
+    },
+    {
+      "company": "Northrop Grumman",
+      "form_type": "",
+      "filed_date": "2026-02-13",
+      "matched_keyword": "Northrop Grumman"
+    },
+    {
+      "company": "Profusa, Inc.  (PFSA, NVACW)  (CIK 0001859807)",
+      "form_type": "",
+      "filed_date": "2026-02-13",
+      "matched_keyword": "\"DARPA\""
+    }
+  ],
+  "recent_awards": [
+    {
+      "recipient": "Boeing",
+      "amount": 22325878874.09,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "INTERNATIONAL SPACE STATION",
+      "date": "1993-11-15"
+    },
+    {
+      "recipient": "Lockheed Martin",
+      "amount": 15502629330.37,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "TAS::80 0124::TAS DESIGN, DEVELOPMENT, TEST&EVALUATION OF PROJECT ORION",
+      "date": "2006-09-06"
+    },
+    {
+      "recipient": "FLUOR MARINE PROPULSION, LLC",
+      "amount": 13469544020.88,
+      "agency": "Department of Energy",
+      "description": "MANAGEMENT AND OPERATION OF THE NAVAL NUCLEAR LABORATORY AND NAVAL NUCLEAR PROPULSION PROGRAM SUPPORT",
+      "date": "2018-07-12"
+    },
+    {
+      "recipient": "Boeing",
+      "amount": 10399228680.0,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "PROVIDE DEVELOPMENTAL HARDWARE AND TEST ARTICLES, AND MANUFACTURE AND ASSEMBLE ARES I UPPER STAGES. THE UPPER STAGE (US)",
+      "date": "2007-09-01"
+    },
+    {
+      "recipient": "Northrop Grumman",
+      "amount": 4418184857.0,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "FIRST DDT AND E, ARES I-X, AND FLIGHT TESTS.  FIRST STAGE WILL BE A FIVE SEGMENT, SOLID ROCKET BOOSTER DERIVED FROM THE ",
+      "date": "2006-04-17"
+    },
+    {
+      "recipient": "Aerojet Rocketdyne",
+      "amount": 3184518882.49,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "IGF::CT::IGF  RS-25 PRODUCTION RESTART TO BE UNDERTAKEN BY THE CONTRACTOR IN SUPPORT OF PROVIDING SIX RS-25 ENGINES MODI",
+      "date": "2015-11-01"
+    },
+    {
+      "recipient": "Leidos",
+      "amount": 3080759041.82,
+      "agency": "National Science Foundation",
+      "description": "SCIENCE OPERATION AND MAINTENANCE SUPPORT FOR THE UNITED STATES ANTARCTIC PROGRAM",
+      "date": "2011-12-23"
+    },
+    {
+      "recipient": "SpaceX",
+      "amount": 3029850123.69,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "IGF::OT::IGF THE COMMERCIAL CREW PROGRAM (CCP) COMMERCIAL CREW TRANSPORTATION CAPABILITY (CCTCAP) CONTRACT WILL PROVIDE ",
+      "date": "2016-12-30"
+    },
+    {
+      "recipient": "SpaceX",
+      "amount": 3016031393.62,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "WORK REQUIRED FOR THE DESIGN, DEVELOPMENT, MANUFACTURE, TEST, LAUNCH, DEMONSTRATION, AND ENGINEERING SUPPORT OF THE HUMA",
+      "date": "2020-05-13"
+    },
+    {
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 2924898288.98,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "EUROPA CLIPPER PROJECT  THE CONTRACT IS THE SPONSORING AGREEMENT BETWEEN THE NATIONAL AERONAUTICS AND SPACE ADMINISTRATI",
+      "date": "2018-10-01"
+    },
+    {
+      "recipient": "Boeing",
+      "amount": 2297843189.0,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "SPACE LAUNCH SYSTEM (SLS) STAGES PRODUCTION AND EVOLUTION CONTRACT (SPEC)",
+      "date": "2019-10-16"
+    },
+    {
+      "recipient": "Lockheed Martin",
+      "amount": 2032336134.57,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "THE GOVERNMENT IS PROCURING THE NEXT-GENERATION GEOSTATIONARY OPERATIONAL ENVIRONMENTAL SATELLITES (GOES) SERIES TO CONT",
+      "date": "2008-12-04"
+    },
+    {
+      "recipient": "FERMI FORWARD DISCOVERY GROUP, LLC",
+      "amount": 1965903038.23,
+      "agency": "Department of Energy",
+      "description": "MANAGEMENT AND OPERATING CONTRACT FOR THE FERMI NATIONAL ACCELERATOR LABORATORY (FNAL)",
+      "date": "2024-09-30"
+    },
+    {
+      "recipient": "AMENTUM TECHNOLOGY, INC.",
+      "amount": 1870896808.85,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "ENGINEERING SERVICES AND SCIENCE CAPABILITY AUGMENTATION (ESSCA)",
+      "date": "2017-12-01"
+    },
+    {
+      "recipient": "Blue Origin",
+      "amount": 1706947161.41,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "RAPID DDT&E AND DEMONSTRATION OF S SUSTAINABLE HUMAN LANDING SYSTEM INTEGRATED LANDER.",
+      "date": "2023-05-18"
+    },
+    {
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 1588516202.0,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "MARS SAMPLE RETURN (MSR) PROGRAM - PHASE A 40-108270",
+      "date": "2020-12-17"
+    },
+    {
+      "recipient": "Northrop Grumman",
+      "amount": 1551196233.03,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "IGF::OT::IGF NEXTSTEP NRA AWARD.  THIS NEXTSTEP CONTRACT BUILDS UPON THE SUCCESS OF COMMERCIAL ORBITAL TRANSPORTATION SE",
+      "date": "2015-09-03"
+    },
+    {
+      "recipient": "BECHTEL NATIONAL, INC.",
+      "amount": 1550689354.01,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "DESIGN AND CONSTRUCTION OF THE NASA SPACE LAUNCH SYSTEM (SLS) MOBILE LAUNCHER 2 (ML2).",
+      "date": "2019-07-01"
+    },
+    {
+      "recipient": "General Dynamics",
+      "amount": 1495892089.85,
+      "agency": "Department of State",
+      "description": "GLOBAL SECURITY ENGINEERING&SUPPLY CHAIN SERVICES.",
+      "date": "2019-06-19"
+    },
+    {
+      "recipient": "BATTELLE SAVANNAH RIVER ALLIANCE, LLC",
+      "amount": 1465372665.46,
+      "agency": "Department of Energy",
+      "description": "SAVANNAH RIVER NATIONAL LABORATORY MANAGEMENT AND OPERATING (M&O) CONTRACT",
+      "date": "2021-02-16"
+    },
+    {
+      "recipient": "HAMILTON SUNDSTRAND SPACE SYSTEMS INTERNATIONAL, INC.",
+      "amount": 1407204745.1,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "EXTRAVEHICULAR SPACE OPERATIONS CONTRACT (ESOC)",
+      "date": "2010-10-01"
+    },
+    {
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 1368471507.34,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "DEEP SPACE NETWORK (DSN)  THE CONTRACT IS THE SPONSORING AGREEMENT BETWEEN THE NATIONAL AERONAUTICS AND SPACE ADMINISTRA",
+      "date": "2018-10-01"
+    },
+    {
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 1265720994.01,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "M2020 MARS SCIENCE ROVER PROJECT-PHASE A-D 60-19107  THE CONTRACT IS THE SPONSORING AGREEMENT BETWEEN THE NATIONAL AERON",
+      "date": "2018-10-01"
+    },
+    {
+      "recipient": "Boeing",
+      "amount": 1238636376.0,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "INTERIM CRYOGENIC PROPULSION STAGE FOR SLS",
+      "date": "2012-10-01"
+    },
+    {
+      "recipient": "RTX (Raytheon)",
+      "amount": 1223917225.67,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "ENGINEERING SERVICES AND DEVELOPMENT LEADING TO THE DELIVERY OF THE VISIBLE INFRARED IMAGER RADIOMETER (VIRS) INSTRUMENT",
+      "date": "2010-09-22"
+    },
+    {
+      "recipient": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+      "amount": 1174108417.0,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "DRAGONFLY EXTENDED PHASE B MISSION UNDER 80MSFC20D0004 AEROSPACE RESEARCH, DEVELOPMENT AND ENGINEERING SUPPORT (ARDES) I",
+      "date": "2022-03-04"
+    },
+    {
+      "recipient": "L3Harris",
+      "amount": 1035791035.0,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "TAS::80 0122::TAS DEVELOPMENT, MANUFACTURING AND SUPPORT TO WEATHER OBSERVING INSTRUMENT",
+      "date": "2004-09-15"
+    },
+    {
+      "recipient": "Leidos",
+      "amount": 987222895.0,
+      "agency": "Federal Acquisition Service",
+      "description": "MILITARY AND FAMILY LIFE COUNSELING. REQUIREMENT FOR WORLDWIDE NON MEDICAL CONFIDENTIAL COUNSELING SERVICES.",
+      "date": "2021-02-01"
+    },
+    {
+      "recipient": "Leidos",
+      "amount": 964758863.0,
+      "agency": "Department of Energy",
+      "description": "RESEARCH SUPPORT SERVICES (RSS)",
+      "date": "2018-12-31"
+    },
+    {
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 809723369.19,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "IGF::CL::IGF DEEP SPACE NETWORK THE CONTRACT IS THE SPONSORING AGREEMENT BETWEEN THE NATIONAL AERONAUTICS AND SPACE ADMI",
+      "date": "2012-10-01"
+    },
+    {
+      "recipient": "General Dynamics",
+      "amount": 805003438.7,
+      "agency": "Federal Acquisition Service",
+      "description": "AWARD OF TASK ORDER 47QFCA210051-NAWCAD WOLF SHIP AND AIR C5ISR SYSTEMS SUPPORT",
+      "date": "2021-07-01"
+    },
+    {
+      "recipient": "Leidos",
+      "amount": 804015701.55,
+      "agency": "Federal Aviation Administration",
+      "description": "THE PURPOSE OF THIS CONTRACT IS TO ENHANCE AND MAINTAIN THE EN ROUTE AUTOMATION AND MODERNIZATION (ERAM), INCLUDING THE ",
+      "date": "2021-06-15"
+    },
+    {
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 795909089.59,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "PSYCHE: JOURNEY TO A METAL WORLD  THE CONTRACT IS THE SPONSORING AGREEMENT BETWEEN THE NATIONAL AERONAUTICS AND SPACE AD",
+      "date": "2018-10-01"
+    },
+    {
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 756784181.0,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "NASA ISRO SYNTHETIC APERTURE RADAR (NISAR) MISSION 89-17620",
+      "date": "2018-10-01"
+    },
+    {
+      "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "amount": 721548941.0,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "NEAR EARTH OBJECT SURVEYOR (NEO SURVEYOR) PROJECT (71-107722)",
+      "date": "2020-06-22"
+    },
+    {
+      "recipient": "Leidos",
+      "amount": 715729612.06,
+      "agency": "Federal Acquisition Service",
+      "description": "THE PURPOSE OF THIS TO IS TO PROVIDE RESEARCH, DESIGN, DEVELOPMENT, INTEGRATION, T&E, INITIAL FIELDING AND OPERATION, LO",
+      "date": "2022-09-14"
+    },
+    {
+      "recipient": "SCIENCE SYSTEMS AND APPLICATIONS, INC.",
+      "amount": 670568775.49,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "ELECTRICAL ENGINEERING SYSTEMS SERVICES THE PRINCIPAL PURPOSE OF THIS CONTRACT IS TO PROVIDE ELECTRICAL/ELECTRONIC ENGIN",
+      "date": "2018-11-01"
+    },
+    {
+      "recipient": "Leidos",
+      "amount": 656127315.16,
+      "agency": "Federal Aviation Administration",
+      "description": "ADVANCED TECHNOLOGIES AND OCEANIC PROCEDURES (ATOP)",
+      "date": "2001-06-18"
+    },
+    {
+      "recipient": "Leidos",
+      "amount": 621126855.15,
+      "agency": "Federal Aviation Administration",
+      "description": "FUTURE FLIGHT SERVICES PROGRAM",
+      "date": "2019-11-26"
+    },
+    {
+      "recipient": "Northrop Grumman",
+      "amount": 584348959.78,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "THE CONTRACTOR SHALL PROVIDE ALL PERSONNEL, FACILITIES, EQUIPMENT, MATERIAL, AND SERVICES NECESSARY TO DESIGN, DEVELOP, ",
+      "date": "2011-09-13"
+    },
+    {
+      "recipient": "General Dynamics",
+      "amount": 583600327.66,
+      "agency": "Federal Acquisition Service",
+      "description": "ENTERPRISE MISSION INFORMATION TECHNOLOGY SERVICES (EMITS)",
+      "date": "2020-11-01"
+    },
+    {
+      "recipient": "Northrop Grumman",
+      "amount": 569524472.4,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "JOINT POLAR SATELLITE SYSTEM-2 SPACECRAFT.  GD-300HP CORE SPACECRAFT INCLUDING ALL ASSOCIATED HARDWARE, SOFTWARE, SOURCE",
+      "date": "2015-03-30"
+    },
+    {
+      "recipient": "Leidos",
+      "amount": 555756832.25,
+      "agency": "Bureau of Alcohol, Tobacco, Firearms and Explosives Acquisition and Property Management Division",
+      "description": "ESA V MANAGED SERVICES (ATF AND FCS)",
+      "date": "2020-05-01"
+    },
+    {
+      "recipient": "Leidos",
+      "amount": 507673256.56,
+      "agency": "Federal Aviation Administration",
+      "description": "TERMINAL FLIGHT DATA MANAGER IGF::OT::IGF",
+      "date": "2016-06-28"
+    },
+    {
+      "recipient": "Lockheed Martin",
+      "amount": 487419360.77,
+      "agency": "Federal Aviation Administration",
+      "description": "WA-10-03770-- INCREMENTAL FUNDING -  NEXTGEN HD TRAJECTORY MGMT-ARRIVAL TACTICAL FLOW_TBFM_ PROGRAM 'NEW CONTRACT'.  TO ",
+      "date": "2010-05-03"
+    },
+    {
+      "recipient": "Lockheed Martin",
+      "amount": 486224471.0,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "TAS::80 0110::TAS GEOSTATIONARY LIGHTNING MAPPER (GLM) INSTRUMENT THE FOR GEOSTATIONARY OPERATIONAL ENVIRONMENTAL SATELL",
+      "date": "2007-12-13"
+    },
+    {
+      "recipient": "PARSONS GOVERNMENT SERVICES INC.",
+      "amount": 458415925.56,
+      "agency": "Federal Acquisition Service",
+      "description": "BOLD VENTURE",
+      "date": "2023-04-27"
+    },
+    {
+      "recipient": "General Dynamics",
+      "amount": 449135878.64,
+      "agency": "Securities and Exchange Commission",
+      "description": "INFRASTRUCTURE SUPPORT SERVICES (ISS) IGF::OT::IGF",
+      "date": "2016-02-01"
+    },
+    {
+      "recipient": "Lockheed Martin",
+      "amount": 437345131.0,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "ORIGINS SPECTRAL INTERPRETATION RESOURCE IDENTIFICATION SECURITY-REGOLITH EXPLORER (OSIRIS-REX) PHASE B EFFORT.  UNDER T",
+      "date": "2012-01-19"
+    },
+    {
+      "recipient": "SCIENCE SYSTEMS AND APPLICATIONS, INC.",
+      "amount": 433422445.18,
+      "agency": "National Aeronautics and Space Administration",
+      "description": "THE PURPOSE OF THIS CONTRACT IS TO ACQUIRE SCIENTIFIC RESEARCH SERVICES THAT CONCEIVES, DEVELOPS AND APPLIES SPACE, FIEL",
+      "date": "2020-04-01"
+    }
+  ],
+  "db_stats": {
+    "sbir_awards": 0,
+    "federal_awards": 590,
+    "edgar_filings": 116,
+    "collection_runs": 2,
+    "briefings": 5
+  }
+}

@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orbital Capital Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.9/babel.min.js"></script>
+    <style>
+        :root {
+            --bg-primary: #0a0e17;
+            --bg-secondary: #111827;
+            --bg-card: #151d2e;
+            --bg-card-hover: #1a2540;
+            --border: #1e2d4a;
+            --border-active: #2563eb;
+            --text-primary: #e2e8f0;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --accent-blue: #3b82f6;
+            --accent-cyan: #06b6d4;
+            --accent-green: #10b981;
+            --accent-amber: #f59e0b;
+            --accent-red: #ef4444;
+            --accent-purple: #8b5cf6;
+            --font-mono: 'JetBrains Mono', monospace;
+            --font-serif: 'Source Serif 4', Georgia, serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-mono);
+            font-size: 13px;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .app {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 24px;
+        }
+
+        /* Header */
+        .header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 20px;
+            margin-bottom: 32px;
+        }
+
+        .header-title {
+            font-size: 11px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--accent-cyan);
+            margin-bottom: 4px;
+        }
+
+        .header-subtitle {
+            font-family: var(--font-serif);
+            font-size: 28px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .header-meta {
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        .header-meta span { margin-right: 24px; }
+
+        /* Stats row */
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .stat-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+        }
+
+        .stat-card:nth-child(1)::before { background: var(--accent-blue); }
+        .stat-card:nth-child(2)::before { background: var(--accent-green); }
+        .stat-card:nth-child(3)::before { background: var(--accent-amber); }
+        .stat-card:nth-child(4)::before { background: var(--accent-purple); }
+
+        .stat-label {
+            font-size: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+        }
+
+        .stat-value {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .stat-sub {
+            font-size: 11px;
+            color: var(--text-secondary);
+            margin-top: 4px;
+        }
+
+        /* Navigation tabs */
+        .tabs {
+            display: flex;
+            gap: 0;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 32px;
+        }
+
+        .tab {
+            padding: 10px 20px;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s;
+            font-family: var(--font-mono);
+            background: none;
+            border-top: none;
+            border-left: none;
+            border-right: none;
+        }
+
+        .tab:hover { color: var(--text-secondary); }
+        .tab.active {
+            color: var(--accent-cyan);
+            border-bottom-color: var(--accent-cyan);
+        }
+
+        /* Content sections */
+        .section { margin-bottom: 40px; }
+
+        .section-title {
+            font-size: 10px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--accent-cyan);
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        /* Recipient bars */
+        .recipient-row {
+            display: flex;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .recipient-rank {
+            width: 28px;
+            font-size: 10px;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .recipient-name {
+            width: 200px;
+            font-weight: 500;
+            color: var(--text-primary);
+            font-size: 12px;
+        }
+
+        .recipient-bar-container {
+            flex: 1;
+            margin: 0 16px;
+            height: 20px;
+            background: var(--bg-secondary);
+            position: relative;
+        }
+
+        .recipient-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--accent-blue), var(--accent-cyan));
+            transition: width 0.8s ease;
+            min-width: 2px;
+        }
+
+        .recipient-amount {
+            width: 120px;
+            text-align: right;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--accent-green);
+        }
+
+        .recipient-count {
+            width: 60px;
+            text-align: right;
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        /* Cross-source signals */
+        .signal-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            padding: 16px 20px;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            transition: border-color 0.2s;
+        }
+
+        .signal-card:hover { border-color: var(--accent-amber); }
+
+        .signal-count {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--accent-amber);
+            width: 40px;
+            text-align: center;
+        }
+
+        .signal-info { flex: 1; }
+
+        .signal-entity {
+            font-weight: 600;
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+
+        .signal-sources {
+            display: flex;
+            gap: 6px;
+        }
+
+        .source-tag {
+            font-size: 9px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 2px 8px;
+            border: 1px solid;
+        }
+
+        .source-tag.usaspending { color: var(--accent-blue); border-color: var(--accent-blue); }
+        .source-tag.sbir { color: var(--accent-green); border-color: var(--accent-green); }
+        .source-tag.edgar { color: var(--accent-purple); border-color: var(--accent-purple); }
+
+        .signal-funding {
+            text-align: right;
+            font-weight: 600;
+            color: var(--accent-green);
+        }
+
+        /* Awards table */
+        .awards-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .awards-table th {
+            font-size: 10px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            text-align: left;
+            padding: 8px 12px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .awards-table td {
+            padding: 10px 12px;
+            border-bottom: 1px solid var(--border);
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+
+        .awards-table tr:hover td { background: var(--bg-card); }
+
+        .awards-table .amount {
+            text-align: right;
+            font-weight: 600;
+            color: var(--accent-green);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .awards-table .recipient-col {
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        /* Briefing markdown */
+        .briefing-content {
+            font-family: var(--font-serif);
+            font-size: 15px;
+            line-height: 1.8;
+            color: var(--text-secondary);
+            max-width: 800px;
+        }
+
+        .briefing-content h1 {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--accent-cyan);
+            margin: 32px 0 16px;
+        }
+
+        .briefing-content h2 {
+            font-family: var(--font-serif);
+            font-size: 20px;
+            color: var(--text-primary);
+            margin: 28px 0 12px;
+            font-weight: 600;
+        }
+
+        .briefing-content h3 {
+            font-size: 16px;
+            color: var(--text-primary);
+            margin: 24px 0 8px;
+        }
+
+        .briefing-content p { margin-bottom: 12px; }
+
+        .briefing-content strong { color: var(--text-primary); }
+
+        .briefing-content hr {
+            border: none;
+            border-top: 1px solid var(--border);
+            margin: 24px 0;
+        }
+
+        /* Agency breakdown */
+        .agency-row {
+            display: flex;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .agency-name {
+            width: 320px;
+            font-size: 12px;
+            color: var(--text-primary);
+        }
+
+        .agency-bar-wrap {
+            flex: 1;
+            margin: 0 16px;
+            height: 14px;
+            background: var(--bg-secondary);
+        }
+
+        .agency-bar {
+            height: 100%;
+            background: var(--accent-purple);
+            opacity: 0.8;
+        }
+
+        .agency-amount {
+            width: 120px;
+            text-align: right;
+            font-size: 12px;
+            color: var(--accent-green);
+            font-weight: 500;
+        }
+
+        /* New entrants */
+        .entrant-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .entrant-name {
+            font-weight: 500;
+            color: var(--accent-amber);
+            font-size: 12px;
+        }
+
+        .entrant-detail {
+            font-size: 11px;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        .entrant-amount {
+            font-weight: 600;
+            color: var(--accent-green);
+            font-size: 12px;
+        }
+
+        /* Loading */
+        .loading {
+            text-align: center;
+            padding: 80px;
+            color: var(--text-muted);
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .loading::after {
+            content: '';
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .stats-row { grid-template-columns: repeat(2, 1fr); }
+            .recipient-name { width: 120px; }
+            .agency-name { width: 160px; }
+            .app { padding: 16px; }
+        }
+    </style>
+</head>
+<body>
+<div id="root"></div>
+
+<script type="text/babel">
+const { useState, useEffect } = React;
+
+function formatCurrency(n) {
+    if (n == null || isNaN(n)) return '$0';
+    if (n >= 1e9) return `$${(n / 1e9).toFixed(1)}B`;
+    if (n >= 1e6) return `$${(n / 1e6).toFixed(1)}M`;
+    if (n >= 1e3) return `$${(n / 1e3).toFixed(0)}K`;
+    return `$${n.toFixed(0)}`;
+}
+
+function formatNumber(n) {
+    if (n == null) return '0';
+    return n.toLocaleString();
+}
+
+function simpleMd(text) {
+    if (!text) return '';
+    return text
+        .replace(/^### (.*$)/gm, '<h3>$1</h3>')
+        .replace(/^## (.*$)/gm, '<h2>$1</h2>')
+        .replace(/^# (.*$)/gm, '<h1>$1</h1>')
+        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+        .replace(/\*(.*?)\*/g, '<em>$1</em>')
+        .replace(/^---$/gm, '<hr/>')
+        .replace(/\n\n/g, '</p><p>')
+        .replace(/\n/g, '<br/>');
+}
+
+function App() {
+    const [data, setData] = useState(null);
+    const [tab, setTab] = useState('overview');
+    const [error, setError] = useState(null);
+
+    useEffect(() => {
+        fetch('./data.json')
+            .then(r => {
+                if (!r.ok) throw new Error('data.json not found — run: python -m src.export');
+                return r.json();
+            })
+            .then(setData)
+            .catch(e => setError(e.message));
+    }, []);
+
+    if (error) return (
+        <div className="app">
+            <div className="loading">
+                {error}<br/><br/>
+                <span style={{fontSize: '11px', color: '#64748b'}}>
+                    Generate dashboard data by running:<br/>
+                    python -m src.export
+                </span>
+            </div>
+        </div>
+    );
+
+    if (!data) return (
+        <div className="app"><div className="loading">Loading intelligence data</div></div>
+    );
+
+    const t = data.totals || {};
+    const maxFunding = data.top_recipients?.[0]?.total_funding || 1;
+    const maxAgency = data.agency_breakdown?.[0]?.total_funding || 1;
+
+    return (
+        <div className="app">
+            <header className="header">
+                <div className="header-title">Orbital Capital Intelligence</div>
+                <div className="header-subtitle">Space & Defense Funding Tracker</div>
+                <div className="header-meta">
+                    <span>Period: {data.period?.start} — {data.period?.end}</span>
+                    <span>Generated: {data.generated_at?.split('T')[0]}</span>
+                    <span>v3 — entity-resolved, RAG-enhanced</span>
+                </div>
+            </header>
+
+            <div className="stats-row">
+                <div className="stat-card">
+                    <div className="stat-label">Federal Contracts</div>
+                    <div className="stat-value">{formatNumber(t.federal_count)}</div>
+                    <div className="stat-sub">{formatCurrency(t.federal_total_funding)} total</div>
+                </div>
+                <div className="stat-card">
+                    <div className="stat-label">SBIR Awards</div>
+                    <div className="stat-value">{formatNumber(t.sbir_count)}</div>
+                    <div className="stat-sub">{formatCurrency(t.sbir_total_funding)} total</div>
+                </div>
+                <div className="stat-card">
+                    <div className="stat-label">SEC Filings</div>
+                    <div className="stat-value">{formatNumber(t.edgar_count)}</div>
+                    <div className="stat-sub">Filtered for relevance</div>
+                </div>
+                <div className="stat-card">
+                    <div className="stat-label">Cross-Source Signals</div>
+                    <div className="stat-value">{data.cross_source_signals?.length || 0}</div>
+                    <div className="stat-sub">Multi-source detections</div>
+                </div>
+            </div>
+
+            <div className="tabs">
+                {['overview','briefing','contracts','signals','agencies'].map(t => (
+                    <button key={t} className={`tab ${tab === t ? 'active' : ''}`} onClick={() => setTab(t)}>
+                        {t}
+                    </button>
+                ))}
+            </div>
+
+            {tab === 'overview' && <OverviewTab data={data} maxFunding={maxFunding} />}
+            {tab === 'briefing' && <BriefingTab data={data} />}
+            {tab === 'contracts' && <ContractsTab data={data} />}
+            {tab === 'signals' && <SignalsTab data={data} />}
+            {tab === 'agencies' && <AgenciesTab data={data} maxAgency={maxAgency} />}
+        </div>
+    );
+}
+
+function OverviewTab({ data, maxFunding }) {
+    return (
+        <>
+            <div className="section">
+                <div className="section-title">Top Recipients — Entity Resolved</div>
+                {data.top_recipients?.slice(0, 12).map((r, i) => (
+                    <div className="recipient-row" key={i}>
+                        <div className="recipient-rank">{String(i + 1).padStart(2, '0')}</div>
+                        <div className="recipient-name">{r.entity}</div>
+                        <div className="recipient-bar-container">
+                            <div className="recipient-bar" style={{width: `${(r.total_funding / maxFunding) * 100}%`}} />
+                        </div>
+                        <div className="recipient-amount">{formatCurrency(r.total_funding)}</div>
+                        <div className="recipient-count">{r.award_count} awards</div>
+                    </div>
+                ))}
+            </div>
+
+            {data.new_entrants?.length > 0 && (
+                <div className="section">
+                    <div className="section-title">Unknown Companies — Potential Watchlist</div>
+                    {data.new_entrants?.slice(0, 8).map((n, i) => (
+                        <div className="entrant-row" key={i}>
+                            <div>
+                                <div className="entrant-name">{n.name}</div>
+                                <div className="entrant-detail">{n.agency} — {n.description}</div>
+                            </div>
+                            <div className="entrant-amount">{formatCurrency(n.award_amount)}</div>
+                        </div>
+                    ))}
+                </div>
+            )}
+        </>
+    );
+}
+
+function BriefingTab({ data }) {
+    return (
+        <div className="section">
+            <div className="section-title">Intelligence Briefing</div>
+            <div className="briefing-content" dangerouslySetInnerHTML={{__html: simpleMd(data.briefing_markdown)}} />
+        </div>
+    );
+}
+
+function ContractsTab({ data }) {
+    return (
+        <div className="section">
+            <div className="section-title">Recent Federal Contract Awards</div>
+            <table className="awards-table">
+                <thead>
+                    <tr>
+                        <th>Recipient</th>
+                        <th>Agency</th>
+                        <th>Description</th>
+                        <th style={{textAlign:'right'}}>Amount</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {data.recent_awards?.map((a, i) => (
+                        <tr key={i}>
+                            <td className="recipient-col">{a.recipient}</td>
+                            <td>{a.agency}</td>
+                            <td>{a.description}</td>
+                            <td className="amount">{formatCurrency(a.amount)}</td>
+                        </tr>
+                    ))}
+                </tbody>
+            </table>
+        </div>
+    );
+}
+
+function SignalsTab({ data }) {
+    return (
+        <div className="section">
+            <div className="section-title">Cross-Source Intelligence Signals</div>
+            <p style={{color: 'var(--text-muted)', fontSize: '11px', marginBottom: '16px'}}>
+                Companies detected across multiple government data systems simultaneously.
+                Higher source count = stronger signal.
+            </p>
+            {data.cross_source_signals?.length === 0 && (
+                <p style={{color: 'var(--text-muted)', padding: '20px 0'}}>
+                    No cross-source signals this period. SBIR data may need collection.
+                </p>
+            )}
+            {data.cross_source_signals?.map((s, i) => (
+                <div className="signal-card" key={i}>
+                    <div className="signal-count">{s.source_count}</div>
+                    <div className="signal-info">
+                        <div className="signal-entity">{s.entity}</div>
+                        <div className="signal-sources">
+                            {s.sources.map(src => (
+                                <span key={src} className={`source-tag ${src.toLowerCase()}`}>{src}</span>
+                            ))}
+                        </div>
+                    </div>
+                    <div className="signal-funding">
+                        {s.federal_total > 0 && <div>{formatCurrency(s.federal_total)} contracts</div>}
+                        {s.sbir_total > 0 && <div>{formatCurrency(s.sbir_total)} SBIR</div>}
+                        {s.edgar_filings > 0 && <div>{s.edgar_filings} filings</div>}
+                    </div>
+                </div>
+            ))}
+
+            {data.edgar_filings?.length > 0 && (
+                <div style={{marginTop: '32px'}}>
+                    <div className="section-title">SEC Filing Activity</div>
+                    <table className="awards-table">
+                        <thead>
+                            <tr>
+                                <th>Company</th>
+                                <th>Form</th>
+                                <th>Filed</th>
+                                <th>Matched Keyword</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {data.edgar_filings.map((f, i) => (
+                                <tr key={i}>
+                                    <td className="recipient-col">{f.company}</td>
+                                    <td>{f.form_type}</td>
+                                    <td>{f.filed_date}</td>
+                                    <td>{f.matched_keyword}</td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
+            )}
+        </div>
+    );
+}
+
+function AgenciesTab({ data, maxAgency }) {
+    return (
+        <div className="section">
+            <div className="section-title">Spending by Agency</div>
+            {data.agency_breakdown?.map((a, i) => (
+                <div className="agency-row" key={i}>
+                    <div className="agency-name">{a.agency}</div>
+                    <div className="agency-bar-wrap">
+                        <div className="agency-bar" style={{width: `${(a.total_funding / maxAgency) * 100}%`}} />
+                    </div>
+                    <div className="agency-amount">{formatCurrency(a.total_funding)}</div>
+                </div>
+            ))}
+
+            {data.sector_concentration?.length > 0 && (
+                <div style={{marginTop: '32px'}}>
+                    <div className="section-title">Sector Concentration (NAICS)</div>
+                    {data.sector_concentration.slice(0, 6).map((s, i) => (
+                        <div className="entrant-row" key={i}>
+                            <div>
+                                <div style={{color: 'var(--text-primary)', fontSize: '12px', fontWeight: 500}}>
+                                    {s.sector}
+                                </div>
+                                <div className="entrant-detail">
+                                    {s.award_count} awards — Top: {s.top_companies?.map(c => c.name).join(', ')}
+                                </div>
+                            </div>
+                            <div className="entrant-amount">{formatCurrency(s.total_funding)}</div>
+                        </div>
+                    ))}
+                </div>
+            )}
+        </div>
+    );
+}
+
+ReactDOM.render(<App />, document.getElementById('root'));
+</script>
+</body>
+</html>
