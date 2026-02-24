@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-02-24T00:12:50.465791",
+  "generated_at": "2026-02-24T08:31:21.698646",
   "period": {
     "start": "2026-01-25",
     "end": "2026-02-24",
@@ -1014,6 +1014,2332 @@
       "date": "2020-04-01"
     }
   ],
+  "company_profiles": {
+    "Boeing": {
+      "entity": "Boeing",
+      "total_federal": 36463239609.25,
+      "total_sbir": 0,
+      "total_combined": 36463239609.25,
+      "federal_count": 7,
+      "sbir_count": 0,
+      "edgar_count": 0,
+      "sources": [
+        "USAspending"
+      ],
+      "agencies": [
+        "Department of Energy",
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 22325878874.09,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "INTERNATIONAL SPACE STATION",
+          "date": "1993-11-15",
+          "naics": null
+        },
+        {
+          "amount": 10399228680.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "PROVIDE DEVELOPMENTAL HARDWARE AND TEST ARTICLES, AND MANUFACTURE AND ASSEMBLE ARES I UPPER STAGES. THE UPPER STAGE (US) ELEMENT IS AN INTEGRAL PART O",
+          "date": "2007-09-01",
+          "naics": null
+        },
+        {
+          "amount": 2297843189.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "SPACE LAUNCH SYSTEM (SLS) STAGES PRODUCTION AND EVOLUTION CONTRACT (SPEC)",
+          "date": "2019-10-16",
+          "naics": null
+        },
+        {
+          "amount": 1238636376.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "INTERIM CRYOGENIC PROPULSION STAGE FOR SLS",
+          "date": "2012-10-01",
+          "naics": null
+        },
+        {
+          "amount": 172882604.16,
+          "agency": "Department of Energy",
+          "description": "",
+          "date": "1999-10-15",
+          "naics": null
+        },
+        {
+          "amount": 25670713.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "IGF::OT::IGF BAA - NEXT SPACE TECHNOLOGIES FOR EXPLORATION PARTNERSHIPS (NEXTSTEP) PROPOSAL - HABITATION.  NASA HAS INCREASINGLY EMBRACED PUBLIC-PRIVA",
+          "date": "2015-12-21",
+          "naics": null
+        },
+        {
+          "amount": 3099173.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "PROVIDE TESTING IN THE BOEING LCAT ARC-JET FACILITY IN SUPPORT OF NASA HYPERSONIC MATERIAL DEVELOPMENT",
+          "date": "2021-04-05",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "Financial Statements",
+          "text": "work remains to be performed. Backlog is converted into revenue, primarily based on the cost incurred or at delivery and acceptance of products, depending on the applicable revenue recognition model.\n\nOur backlog at December 31, 2025 was $ 682,207. We expect approximately 13% to be converted to revenue through 2026 and approximately 55% through 2029, with the remainder thereafter. There is significant uncertainty regarding the timing of when backlog will convert into revenue. We may experience reductions to backlog and/or significant order cancellations due to various factors including deliver",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "Business Overview",
+          "text": "Item 1. Business\nThe Boeing Company, together with its subsidiaries (herein referred to as \u201cBoeing,\u201d the \u201cCompany,\u201d \u201cwe,\u201d \u201cus,\u201d \u201cour\u201d), is one of the world\u2019s major aerospace firms.\n\nWe are organized based on the products and services we offer. We operate in three reportable segments:\n\n#### \u2022\n\n#### Commercial Airplanes (BCA);\n#### \u2022\n\n#### Defense, Space & Security (BDS);\n#### \u2022\n\n#### Global Services (BGS).\n\n#### Commercial Airplanes Segment\nThis segment develops, produces and markets commercial jet aircraft principally to the commercial airline industry worldwide. We are a leading producer of c",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Risk Factors",
+          "text": "Washington in 1916 and reincorporated in Delaware in 1934. Our principal executive offices are located at 929 Long Bridge Drive, Arlington, Virginia 22202, and our telephone number is (703) 465-3500.\n\nGeneral information about us can be found at www.boeing.com. The information contained on or connected to our website is not incorporated by reference into this Annual Report on Form 10-K and should not be considered part of this or any other report filed with the Securities and Exchange Commission (SEC). Our Annual Report on Form 10-K, Quarterly Reports on Form 10-Q and Current Reports on Form 8",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Business Overview",
+          "text": "Item 1. Business\nThe Boeing Company, together with its subsidiaries (herein referred to as \u201cBoeing,\u201d the \u201cCompany,\u201d \u201cwe,\u201d \u201cus,\u201d \u201cour\u201d), is one of the world\u2019s major aerospace firms.\n\nWe are organized based on the products and services we offer. We operate in three reportable segments:\n\n#### \u2022\n\n#### Commercial Airplanes (BCA);\n#### \u2022\n\n#### Defense, Space & Security (BDS);\n#### \u2022\n\n#### Global Services (BGS).\n\n#### Commercial Airplanes Segment\nThis segment develops, produces and markets commercial jet aircraft principally to the commercial airline industry worldwide. We are a leading producer of c",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "MD&A",
+          "text": "Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations\n\n### Consolidated Results of Operations and Financial Condition\n\n#### Overview\nWe are a global market leader in the design, development, manufacture, sale, service and support of commercial jetliners, military aircraft, satellites, missile defense, human space flight and launch systems and services. We are one of the two major manufacturers of 100+ seat airplanes for the worldwide commercial airline industry and one of the largest defense contractors in the U.S. While our principal operations are in t",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Business Overview",
+          "text": "Item 1. Business\nThe Boeing Company, together with its subsidiaries (herein referred to as \u201cBoeing,\u201d the \u201cCompany,\u201d \u201cwe,\u201d \u201cus,\u201d \u201cour\u201d), is one of the world\u2019s major aerospace firms.\n\nWe are organized based on the products and services we offer. We operate in three reportable segments:\n\n#### \u2022\n\n#### Commercial Airplanes (BCA);\n#### \u2022\n\n#### Defense, Space & Security (BDS);\n#### \u2022\n\n#### Global Services (BGS).\n\n#### Commercial Airplanes Segment\nThis segment develops, produces and markets commercial jet aircraft principally to the commercial airline industry worldwide. We are a leading producer of c",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    },
+    "Lockheed Martin": {
+      "entity": "Lockheed Martin",
+      "total_federal": 21156384266.930004,
+      "total_sbir": 0,
+      "total_combined": 21156384266.930004,
+      "federal_count": 22,
+      "sbir_count": 0,
+      "edgar_count": 1,
+      "sources": [
+        "EDGAR",
+        "USAspending"
+      ],
+      "agencies": [
+        "Department of Commerce",
+        "Department of Homeland Security",
+        "Department of Transportation",
+        "Department of the Interior",
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 15502629330.37,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "TAS::80 0124::TAS DESIGN, DEVELOPMENT, TEST&EVALUATION OF PROJECT ORION",
+          "date": "2006-09-06",
+          "naics": null
+        },
+        {
+          "amount": 2032336134.57,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "THE GOVERNMENT IS PROCURING THE NEXT-GENERATION GEOSTATIONARY OPERATIONAL ENVIRONMENTAL SATELLITES (GOES) SERIES TO CONTINUE ITS MISSION THROUGH NEW R",
+          "date": "2008-12-04",
+          "naics": null
+        },
+        {
+          "amount": 487419360.77,
+          "agency": "Federal Aviation Administration",
+          "description": "WA-10-03770-- INCREMENTAL FUNDING -  NEXTGEN HD TRAJECTORY MGMT-ARRIVAL TACTICAL FLOW_TBFM_ PROGRAM 'NEW CONTRACT'.  TO PROVIDE PROGRAM MANAGEMENT, SY",
+          "date": "2010-05-03",
+          "naics": null
+        },
+        {
+          "amount": 486224471.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "TAS::80 0110::TAS GEOSTATIONARY LIGHTNING MAPPER (GLM) INSTRUMENT THE FOR GEOSTATIONARY OPERATIONAL ENVIRONMENTAL SATELLITES (GOES) R.  THE CONTRACTOR",
+          "date": "2007-12-13",
+          "naics": null
+        },
+        {
+          "amount": 437345131.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "ORIGINS SPECTRAL INTERPRETATION RESOURCE IDENTIFICATION SECURITY-REGOLITH EXPLORER (OSIRIS-REX) PHASE B EFFORT.  UNDER THIS CONTRACT, THE CONTRACTOR S",
+          "date": "2012-01-19",
+          "naics": null
+        },
+        {
+          "amount": 363374601.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "DESIGN BUILD AND DELIVER 3 GEOXO SPACECRAFT",
+          "date": "2024-07-01",
+          "naics": null
+        },
+        {
+          "amount": 353822522.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "THE MOSES II EFFORT IS A FIVE-YEAR SOLE-SOURCE FOLLOW-ON CONTRACT  TO MAINTAIN THE HEALTH AND SAFETY OF THE HST OBSERVATORY THROUGH THE NEXT PHASE OF ",
+          "date": "2011-07-01",
+          "naics": null
+        },
+        {
+          "amount": 353509508.0,
+          "agency": "National Oceanic and Atmospheric Administration",
+          "description": "NOAA/OMAO_PRODUCTION OF UP TO FOUR (4) FULLY MODIFIED C130J AIRCRAFT",
+          "date": "2024-09-30",
+          "naics": null
+        },
+        {
+          "amount": 325409715.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "TAS::80 0114::TAS SOLAR ULTRAVIOLET IMAGER (SUVI) INSTRUMENT.  THIS CONTRACT IS FOR THE DESIGN, ANALYZE, DEVELOP, FABRICATE, INTEGRATE, TEST, EVALUATE",
+          "date": "2007-09-24",
+          "naics": null
+        },
+        {
+          "amount": 214759526.89,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "MULTI-SLIT SOLAR EXPLORER (MUSE) MISSION PHASE A",
+          "date": "2021-04-26",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2026-01-29",
+          "matched_keyword": "\"space force\""
+        }
+      ],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "Risk Factors",
+          "text": "olidated financial statements.\n\n<div align='center'>56</div>\n\n#### Lockheed Martin Corporation\n\n### Notes to Consolidated Financial Statements\nNote 1 \u2013 Organization and Significant Accounting Policies\n\nOrganization \u2013 We are a global aerospace and defense technology company that builds and sustains the solutions America and its allies need to deter conflict and advance national security and scientific exploration objectives. Our fourbusiness areas \u2013 Aeronautics, Missiles and Fire Control (MFC), Rotary and Mission Systems (RMS), and Space \u2013 work as one company offering integrated solutions, at s",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "Risk Factors",
+          "text": "nd Restated 2021 Management Incentive Compensation Plan (incorporated by reference to Exhibit 10.5 to Lockheed Martin Corporation\u2019s Quarterly Report on Form 10-Q for the quarter ended March 26, 2023).                                                                         |\n| 10.21 |     | Lockheed Martin Corporation 2020 Incentive Performance Award Plan (incorporated by reference to Exhibit 10.1 to Lockheed Martin Corporation\u2019s Current Report on Form 8-K filed with the SEC on April 23, 2020).                                                                                                      ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Risk Factors",
+          "text": "olidated financial statements.\n\n<div align='center'>56</div>\n\n#### Lockheed Martin Corporation\n\n### Notes to Consolidated Financial Statements\nNote 1 \u2013 Organization and Significant Accounting Policies\n\nOrganization \u2013 We are a global aerospace and defense technology company that builds and sustains the solutions America and its allies need to deter conflict and advance national security and scientific exploration objectives. Our fourbusiness areas \u2013 Aeronautics, Missiles and Fire Control (MFC), Rotary and Mission Systems (RMS), and Space \u2013 work as one company offering integrated solutions, at s",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Risk Factors",
+          "text": "rnational customers in defense, civil and commercial applications. Our principal customers are agencies of the U.S. Government and allies. In 2025, 72% of our $75.0 billion in sales were from the U.S. Government, either as a prime contractor or as a subcontractor (including 63% from the Department of War (DoW), also known as the Department of Defense under 10 U.S.C. \u00a7 111(a)) and 28% were from international customers (including foreign military sales (FMS) contracted through the U.S. Government).\n\nWe operate in four business segments: Aeronautics, Missiles and Fire Control (MFC), Rotary and Mi",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Risk Factors",
+          "text": "e current and future needs of our customers. We accomplish this in part by our independent research and development activities and through acquisition, divestiture and internal realignment activities.\n\nWe selectively pursue the acquisition of businesses, investments and ventures at attractive valuations that will expand or complement our current portfolio and allow access to new customers or technologies. We also may explore the divestiture of businesses, investments or ventures that no longer meet our needs or strategy or that could perform better outside of our organization or with a differe",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Risk Factors",
+          "text": "|\n| 10.11 |     | Form of Indemnification Agreement (incorporated by reference to Exhibit 10.34 to Lockheed Martin Corporation\u2019s Annual Report on Form 10-K for the year ended December 31, 2009).                                                                                                                                                    |\n| 10.12 |     | Lockheed Martin Corporation Supplemental Savings Plan, as amended and restated effective January 1, 2015 (incorporated by reference to Exhibit 10.4 to Lockheed Martin Corporation\u2019s Quarterly Report on Form 10-Q for the quarter ended March 2",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    },
+    "Northrop Grumman": {
+      "entity": "Northrop Grumman",
+      "total_federal": 7886596482.609999,
+      "total_sbir": 0,
+      "total_combined": 7886596482.609999,
+      "federal_count": 19,
+      "sbir_count": 0,
+      "edgar_count": 2,
+      "sources": [
+        "EDGAR",
+        "USAspending"
+      ],
+      "agencies": [
+        "Department of Commerce",
+        "Department of Homeland Security",
+        "Department of Transportation",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 4418184857.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "FIRST DDT AND E, ARES I-X, AND FLIGHT TESTS.  FIRST STAGE WILL BE A FIVE SEGMENT, SOLID ROCKET BOOSTER DERIVED FROM THE SPACE SHUTTLE PROGRAM (SSP) SO",
+          "date": "2006-04-17",
+          "naics": null
+        },
+        {
+          "amount": 1551196233.03,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "IGF::OT::IGF NEXTSTEP NRA AWARD.  THIS NEXTSTEP CONTRACT BUILDS UPON THE SUCCESS OF COMMERCIAL ORBITAL TRANSPORTATION SERVICES SPACE ACT AGREEMENT DEV",
+          "date": "2015-09-03",
+          "naics": null
+        },
+        {
+          "amount": 584348959.78,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "THE CONTRACTOR SHALL PROVIDE ALL PERSONNEL, FACILITIES, EQUIPMENT, MATERIAL, AND SERVICES NECESSARY TO DESIGN, DEVELOP, MANUFACTURE, INTEGRATE, TEST, ",
+          "date": "2011-09-13",
+          "naics": null
+        },
+        {
+          "amount": 569524472.4,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "JOINT POLAR SATELLITE SYSTEM-2 SPACECRAFT.  GD-300HP CORE SPACECRAFT INCLUDING ALL ASSOCIATED HARDWARE, SOFTWARE, SOURCE CODE, MAINTENANCE SYSTEM AND ",
+          "date": "2015-03-30",
+          "naics": null
+        },
+        {
+          "amount": 328358502.57,
+          "agency": "U.S. Customs and Border Protection",
+          "description": "P-3 AIRCRAFT MAINTENANCE AND LOGISTIC SUPPORT SERVICES",
+          "date": "2020-09-01",
+          "naics": null
+        },
+        {
+          "amount": 101978516.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "THIS EFFORT IS FOR WORK PERFORMED DURING PHASE B THROUGH F OF THE TRANSITING EXOPLANET SURVEY SATELLITE (TESS) MISSION. THE SPECIFIC REQUIREMENTS FOR ",
+          "date": "2014-03-24",
+          "naics": null
+        },
+        {
+          "amount": 89816750.57,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "PROVIDE AIRCRAFT AND GROUND CONTROL STATION (GCS) SPARE PARTS AND PROVIDE ENGINEERING, MAINTENANCE TECHNICIAN, LOGISTICS TECHNICIAN AND PILOT SUPPORT.",
+          "date": "2021-01-16",
+          "naics": null
+        },
+        {
+          "amount": 63982709.2,
+          "agency": "Federal Acquisition Service",
+          "description": "B1 RADAR SUSTAINING ENGINEERING SUPPORT",
+          "date": "2021-02-12",
+          "naics": null
+        },
+        {
+          "amount": 54884615.17,
+          "agency": "Federal Aviation Administration",
+          "description": "IGF::OT::IGF NORTHRUP GRUMMAN MISSION SYSTEMS (NGMS)SUPPORT FOR RAPID DEPLOYMENT VOICE SWITCH IIA (RDVS IIA), ENHANCED TERMINAL VOICE SWITCH (ETVS) OR",
+          "date": "2017-06-08",
+          "naics": null
+        },
+        {
+          "amount": 27384214.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "ICE, CLOUD, AND LAND ELEVATION-2 (ICESAT-2) MISSION OPERATIONS CENTER (MOC) SUPPORT CENTER CONTRACT - PROVIDE HIGHLY SPECIALIZED ENGINEERING SERVICES ",
+          "date": "2022-02-14",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2026-02-13",
+          "matched_keyword": "Northrop Grumman"
+        },
+        {
+          "form_type": "",
+          "filed_date": "2026-01-27",
+          "matched_keyword": "\"space development agency\""
+        }
+      ],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "MD&A",
+          "text": "reported in our consolidated financial statements. We employ judgment in making our estimates in consideration of historical experience, currently available information\n\n<div align='center'>-39-</div>\n\n#### NORTHROP GRUMMAN CORPORATION\nand various other assumptions that we believe to be reasonable under the circumstances. Actual results could differ from our estimates and assumptions, and any such differences could be material to our consolidated financial statements. We believe the following accounting policies are critical to the understanding of our consolidated financial statements and req",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "Business Overview",
+          "text": "uction or mature production), negotiated fee arrangements, achievement of performance objectives, unexpected macroeconomic factors or other circumstances, and cost, schedule and technical performance.\n\nSee Note 1 to the consolidated financial statements and \u201cRisk Factors\u201d for further information regarding our contracts and Note 15 to the consolidated financial statements for sales by contract type.\n\n<div align='center'>-6-</div>\n\n#### NORTHROP GRUMMAN CORPORATION\nThe following table summarizes sales for the year ended December 31, 2025, recognized by contract type and customer category:\n\n| $ i",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Business Overview",
+          "text": "Item 1. Business\n\n#### HISTORY AND ORGANIZATION\n\n#### History\nNorthrop Grumman Corporation (herein referred to as \u201cNorthrop Grumman,\u201d the \u201ccompany,\u201d \u201cwe,\u201d \u201cus,\u201d or \u201cour\u201d) is a leading global aerospace and defense technology company. We deliver a broad range of products, services and solutions to U.S. and international customers, and principally to the U.S. Department of War (\u201cDoW\u201d) and intelligence community. Our broad portfolio is aligned to support national security priorities and our solutions equip our customers with capabilities they need to connect, protect and advance humanity.\n\nThe com",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Financial Statements",
+          "text": "52 |     |   |   -128 |\n| Total shareholders\u2019 equity                    |                                         | $                      | 16,674 |     | $ | 15,290 |     | $ | 14,795 |\n| Cash dividends declared per share             |                                         | $                      |   8.99 |     | $ |   8.05 |     | $ |   7.34 |\n\nThe accompanying notes are an integral part of these consolidated financial statements.\n\n<div align='center'>-51-</div>\n\n#### NORTHROP GRUMMAN CORPORATION\n\n#### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS\n1. SUMMARY OF SIGNIFICANT ACCOUNTING POLICI",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Business Overview",
+          "text": "Item 1. Business\n\n#### HISTORY AND ORGANIZATION\n\n#### History\nNorthrop Grumman Corporation (herein referred to as \u201cNorthrop Grumman,\u201d the \u201ccompany,\u201d \u201cwe,\u201d \u201cus,\u201d or \u201cour\u201d) is a leading global aerospace and defense technology company. We deliver a broad range of products, services and solutions to U.S. and international customers, and principally to the U.S. Department of War (\u201cDoW\u201d) and intelligence community. Our broad portfolio is aligned to support national security priorities and our solutions equip our customers with capabilities they need to connect, protect and advance humanity.\n\nThe com",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "MD&A",
+          "text": "hile the ultimate outcome of these discussions remains uncertain, we currently expect any agreement to accelerate production rate would require future investment by the\n\n<div align='center'>-28-</div>\n\n#### NORTHROP GRUMMAN CORPORATION\ncompany to expand production capacity along with the opportunity to earn improved returns on the LRIP and NTE phases of the program.\n\nDuring the fourth quarter of 2023, we recognized a projected loss of $1.56 billion across the five LRIP options. During the first quarter of 2025, we recognized an additional $477 million loss across the five LRIP options. During ",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    },
+    "Aerojet Rocketdyne": {
+      "entity": "Aerojet Rocketdyne",
+      "total_federal": 3468683253.91,
+      "total_sbir": 0,
+      "total_combined": 3468683253.91,
+      "federal_count": 2,
+      "sbir_count": 0,
+      "edgar_count": 0,
+      "sources": [
+        "USAspending"
+      ],
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 3184518882.49,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "IGF::CT::IGF  RS-25 PRODUCTION RESTART TO BE UNDERTAKEN BY THE CONTRACTOR IN SUPPORT OF PROVIDING SIX RS-25 ENGINES MODIFIED AS NECESSARY FOR THE TECH",
+          "date": "2015-11-01",
+          "naics": null
+        },
+        {
+          "amount": 284164371.42,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "EXPLORATION UPPER STAGE ENGINES  MSFC WILL PROCURE TEN (10) RL10 FLIGHT ENGINES FROM AEROJET ROCKETDYNE, INC. TO SUPPORT THE SPACE LAUNCH SYSTEM (SLS)",
+          "date": "2016-04-01",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [],
+      "rag_excerpts": [],
+      "has_rag": false
+    },
+    "Leidos": {
+      "entity": "Leidos",
+      "total_federal": 12677179340.779999,
+      "total_sbir": 0,
+      "total_combined": 12677179340.779999,
+      "federal_count": 51,
+      "sbir_count": 0,
+      "edgar_count": 1,
+      "sources": [
+        "EDGAR",
+        "USAspending"
+      ],
+      "agencies": [
+        "Department of Energy",
+        "Department of Health and Human Services",
+        "Department of Homeland Security",
+        "Department of Housing and Urban Development",
+        "Department of Justice",
+        "Department of Transportation",
+        "Department of Veterans Affairs",
+        "Department of the Treasury",
+        "Federal Trade Commission",
+        "General Services Administration",
+        "National Aeronautics and Space Administration",
+        "National Science Foundation",
+        "Nuclear Regulatory Commission"
+      ],
+      "federal_awards": [
+        {
+          "amount": 3080759041.82,
+          "agency": "National Science Foundation",
+          "description": "SCIENCE OPERATION AND MAINTENANCE SUPPORT FOR THE UNITED STATES ANTARCTIC PROGRAM",
+          "date": "2011-12-23",
+          "naics": null
+        },
+        {
+          "amount": 987222895.0,
+          "agency": "Federal Acquisition Service",
+          "description": "MILITARY AND FAMILY LIFE COUNSELING. REQUIREMENT FOR WORLDWIDE NON MEDICAL CONFIDENTIAL COUNSELING SERVICES.",
+          "date": "2021-02-01",
+          "naics": null
+        },
+        {
+          "amount": 964758863.0,
+          "agency": "Department of Energy",
+          "description": "RESEARCH SUPPORT SERVICES (RSS)",
+          "date": "2018-12-31",
+          "naics": null
+        },
+        {
+          "amount": 804015701.55,
+          "agency": "Federal Aviation Administration",
+          "description": "THE PURPOSE OF THIS CONTRACT IS TO ENHANCE AND MAINTAIN THE EN ROUTE AUTOMATION AND MODERNIZATION (ERAM), INCLUDING THE EN ROUTE INFORMATION DISPLAY S",
+          "date": "2021-06-15",
+          "naics": null
+        },
+        {
+          "amount": 715729612.06,
+          "agency": "Federal Acquisition Service",
+          "description": "THE PURPOSE OF THIS TO IS TO PROVIDE RESEARCH, DESIGN, DEVELOPMENT, INTEGRATION, T&E, INITIAL FIELDING AND OPERATION, LOGISTICS, MAINTENANCE, SUSTAINM",
+          "date": "2022-09-14",
+          "naics": null
+        },
+        {
+          "amount": 656127315.16,
+          "agency": "Federal Aviation Administration",
+          "description": "ADVANCED TECHNOLOGIES AND OCEANIC PROCEDURES (ATOP)",
+          "date": "2001-06-18",
+          "naics": null
+        },
+        {
+          "amount": 621126855.15,
+          "agency": "Federal Aviation Administration",
+          "description": "FUTURE FLIGHT SERVICES PROGRAM",
+          "date": "2019-11-26",
+          "naics": null
+        },
+        {
+          "amount": 555756832.25,
+          "agency": "Bureau of Alcohol, Tobacco, Firearms and Explosives Acquisition and Property Management Division",
+          "description": "ESA V MANAGED SERVICES (ATF AND FCS)",
+          "date": "2020-05-01",
+          "naics": null
+        },
+        {
+          "amount": 507673256.56,
+          "agency": "Federal Aviation Administration",
+          "description": "TERMINAL FLIGHT DATA MANAGER IGF::OT::IGF",
+          "date": "2016-06-28",
+          "naics": null
+        },
+        {
+          "amount": 327127679.83,
+          "agency": "National Institutes of Health",
+          "description": "NCI OPERATIONAL TASK ORDER, FY26-FY27",
+          "date": "2025-08-31",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2026-02-17",
+          "matched_keyword": "\"space force\""
+        }
+      ],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "Financial Statements",
+          "text": "$ 52million and $ 48million, respectively, was received from ESPP plan participants for the issuance of Leidos\u2019 stock. A total of 1.5million shares remain available for future issuance under the ESPP.\n\n#### Leidos Holdings, Inc. Annual Report89\nLEIDOS HOLDINGS, INC.\nNOTES TO CONSOLIDATED FINANCIAL STATEMENTS\n\nStock-based compensation and related tax benefits recognized under all plans were as follows:\n\n| (in millions)                                         |     | Year Ended |    | January 2, \n 2026       |     |   |    | January 3, \n 2025       |     |   |    | December 29, \n 2023         |\n",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "Financial Statements",
+          "text": "ral Aviation Administration (\u201cFAA\u201d), the Department of Veterans Affairs (\u201cVA\u201d) and many other U.S. civilian, state and local government agencies, foreign government agencies and commercial businesses. With a focus on delivering mission-critical solutions, Leidos generated 87% of revenues for the fiscal year ended January 2, 2026, (\u201cfiscal 2025\u201d) from U.S. government contracts, either as a prime contractor or a subcontractor to others. Approximately 8% of our revenues are generated by entities located outside of the United States.\n\nBy leveraging expertise in multiple disciplines, tailoring our ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Financial Statements",
+          "text": "or the occurrence of unanticipated events after the date of those statements or to conform these statements to actual results.\n\n#### 2Leidos Holdings, Inc. Annual Report\n\n# Part I\n\n## Item 1. Business\n\n### OUR COMPANY\nLeidos Holdings, Inc. (\u201cLeidos\u201d), a Delaware corporation, is a holding company whose direct 100%-owned subsidiary and principal operating company is Leidos, Inc. Leidos was founded in 1969 by physicist Dr. Robert Beyster. Since our founding 57 years ago, we have applied our expertise in science, research and engineering in rapidly-evolving technologies and markets to solve comple",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Financial Statements",
+          "text": "s, Inc. Annual Report\n\n#### LEIDOS HOLDINGS, INC.\n\n#### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS\nNote 1\u2014Nature of Operations and Basis of Presentation\n\nNATURE OF OPERATIONS AND BASIS OF PRESENTATION\n\nLeidos Holdings, Inc. (\u201cLeidos\u201d), a Delaware corporation, is a holding company whose direct 100%-owned subsidiary and principal operating company is Leidos, Inc. Leidos is an industry and technology leader serving government and commercial customers with smarter, more efficient digital and mission innovations. Headquartered in Reston, Virginia, with 47,000global employees, Leidos\u2019 customers incl",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Financial Statements",
+          "text": "to do so could impair our ability to perform our contractual obligations efficiently and on schedule to meet our customers\u2019 needs and win new business, which could adversely affect our future results. We believe our success will also depend on the continued employment of a highly qualified and experienced senior leadership team and its ability to retain existing business, generate new business, execute our business plans in an efficient and effective manner, and our ability to adequately plan for the succession of our senior leadership team and continually develop new members of senior leaders",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Financial Statements",
+          "text": "or the occurrence of unanticipated events after the date of those statements or to conform these statements to actual results.\n\n#### 2Leidos Holdings, Inc. Annual Report\n\n# Part I\n\n## Item 1. Business\n\n### OUR COMPANY\nLeidos Holdings, Inc. (\u201cLeidos\u201d), a Delaware corporation, is a holding company whose direct 100%-owned subsidiary and principal operating company is Leidos, Inc. Leidos was founded in 1969 by physicist Dr. Robert Beyster. Since our founding 57 years ago, we have applied our expertise in science, research and engineering in rapidly-evolving technologies and markets to solve comple",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    },
+    "SpaceX": {
+      "entity": "SpaceX",
+      "total_federal": 6471714861.45,
+      "total_sbir": 0,
+      "total_combined": 6471714861.45,
+      "federal_count": 4,
+      "sbir_count": 0,
+      "edgar_count": 0,
+      "sources": [
+        "USAspending"
+      ],
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 3029850123.69,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "IGF::OT::IGF THE COMMERCIAL CREW PROGRAM (CCP) COMMERCIAL CREW TRANSPORTATION CAPABILITY (CCTCAP) CONTRACT WILL PROVIDE COMPLETION OF THE DESIGN, DEVE",
+          "date": "2016-12-30",
+          "naics": null
+        },
+        {
+          "amount": 3016031393.62,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "WORK REQUIRED FOR THE DESIGN, DEVELOPMENT, MANUFACTURE, TEST, LAUNCH, DEMONSTRATION, AND ENGINEERING SUPPORT OF THE HUMAN LANDING SYSTEM (HLS) INTEGRA",
+          "date": "2020-05-13",
+          "naics": null
+        },
+        {
+          "amount": 425568844.14,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "DESIGN, DEVELOP, MANUFACTURE, TEST, INTEGRATE, ACHIEVE NASA ACCEPTANCE, DELIVER, AND SUSTAIN ITS UNITED STATES DEORBIT VEHICLE (USDV) SUCH THAT THE US",
+          "date": "2024-06-26",
+          "naics": null
+        },
+        {
+          "amount": 264500.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "STARSHIELD TERMINALS WITH GLOBAL ACCESS SUBSCRIPTIONS",
+          "date": "2025-12-22",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [],
+      "rag_excerpts": [],
+      "has_rag": false
+    },
+    "Blue Origin": {
+      "entity": "Blue Origin",
+      "total_federal": 1715998934.41,
+      "total_sbir": 0,
+      "total_combined": 1715998934.41,
+      "federal_count": 3,
+      "sbir_count": 0,
+      "edgar_count": 0,
+      "sources": [
+        "USAspending"
+      ],
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 1706947161.41,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "RAPID DDT&E AND DEMONSTRATION OF S SUSTAINABLE HUMAN LANDING SYSTEM INTEGRATED LANDER.",
+          "date": "2023-05-18",
+          "naics": null
+        },
+        {
+          "amount": 4664767.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "NASA LAUNCH SERVICES (NLS) II CONTRACT",
+          "date": "2020-12-16",
+          "naics": null
+        },
+        {
+          "amount": 4387006.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "THE OBJECTIVE OF THIS STUDY IS TO DEVELOP AND ASSESS A VARIETY OF END-TO-END LOGISTICS AND MOBILITY ARCHITECTURES. THE ASSESSMENTS WILL INCLUDE FIGURE",
+          "date": "2025-04-30",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [],
+      "rag_excerpts": [],
+      "has_rag": false
+    },
+    "General Dynamics": {
+      "entity": "General Dynamics",
+      "total_federal": 10021065213.509998,
+      "total_sbir": 0,
+      "total_combined": 10021065213.509998,
+      "federal_count": 62,
+      "sbir_count": 0,
+      "edgar_count": 1,
+      "sources": [
+        "EDGAR",
+        "USAspending"
+      ],
+      "agencies": [
+        "Agency for International Development",
+        "Department of Commerce",
+        "Department of Education",
+        "Department of Energy",
+        "Department of Health and Human Services",
+        "Department of Homeland Security",
+        "Department of Justice",
+        "Department of Labor",
+        "Department of State",
+        "Department of Transportation",
+        "Department of Veterans Affairs",
+        "Department of the Interior",
+        "General Services Administration",
+        "Securities and Exchange Commission"
+      ],
+      "federal_awards": [
+        {
+          "amount": 1495892089.85,
+          "agency": "Department of State",
+          "description": "GLOBAL SECURITY ENGINEERING&SUPPLY CHAIN SERVICES.",
+          "date": "2019-06-19",
+          "naics": null
+        },
+        {
+          "amount": 805003438.7,
+          "agency": "Federal Acquisition Service",
+          "description": "AWARD OF TASK ORDER 47QFCA210051-NAWCAD WOLF SHIP AND AIR C5ISR SYSTEMS SUPPORT",
+          "date": "2021-07-01",
+          "naics": null
+        },
+        {
+          "amount": 583600327.66,
+          "agency": "Federal Acquisition Service",
+          "description": "ENTERPRISE MISSION INFORMATION TECHNOLOGY SERVICES (EMITS)",
+          "date": "2020-11-01",
+          "naics": null
+        },
+        {
+          "amount": 449135878.64,
+          "agency": "Securities and Exchange Commission",
+          "description": "INFRASTRUCTURE SUPPORT SERVICES (ISS) IGF::OT::IGF",
+          "date": "2016-02-01",
+          "naics": null
+        },
+        {
+          "amount": 399468544.63,
+          "agency": "Federal Acquisition Service",
+          "description": "THE SCOPE OF THIS REQUIREMENT INCLUDES PROGRAM MANAGEMENT SERVICES, TRANSITION SERVICES, AND A FULL RANGE OF ENTERPRISE IT-RELATED SERVICES AND TECHNI",
+          "date": "2020-09-25",
+          "naics": null
+        },
+        {
+          "amount": 389059426.0,
+          "agency": "Federal Acquisition Service",
+          "description": "MANAGED APPLICATION, INFRASTRUCTURE, NETWORKING, ENTERPRISE, AND SECURITY SERVICES (MAINES) IN SUPPORT OF THE ENVIRONMENTAL PROTECTION AGENCY (EPA)",
+          "date": "2022-04-04",
+          "naics": null
+        },
+        {
+          "amount": 382452311.69,
+          "agency": "Federal Aviation Administration",
+          "description": "NEXCOM SEGMENT II, UHF/VHF RADIOS  TAS::69 8107::TAS",
+          "date": "2012-05-02",
+          "naics": null
+        },
+        {
+          "amount": 296765044.82,
+          "agency": "Federal Acquisition Service",
+          "description": "IGF::OT::IGF TASK ORDER AWARD FOR WSP REQUIREMENT",
+          "date": "2018-12-18",
+          "naics": null
+        },
+        {
+          "amount": 282039419.42,
+          "agency": "Office of Procurement Operations",
+          "description": "OPERATE AND MAINTAIN THE OBIM INFRASTRUCTURE COMPONENTS AND ASSOCIATED APPLICATIONS AND OTHER FUNCTIONALITY OF THE PRODUCTION AND NON-PRODUCTION ENVIR",
+          "date": "2023-12-31",
+          "naics": null
+        },
+        {
+          "amount": 272625557.0,
+          "agency": "Federal Acquisition Service",
+          "description": "THE PURPOSE OF THIS IS TO INCREMENTALLY FUND AND AWARD THE CITS TASK ORDER.",
+          "date": "2024-02-05",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2026-01-30",
+          "matched_keyword": "\"space development agency\""
+        }
+      ],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "general",
+          "text": "he G800, which entered service in 2025. In addition, we expect the growing installed base of aircraft will continue to lead to increased demand for global aircraft services.\n\n### RESULTS OF OPERATIONS\n\n### INTRODUCTION\nThe following paragraphs explain how we recognize revenue and operating costs in our operating segments and the terminology we use to describe our operating results.\n\nIn the Aerospace segment, we record revenue on contracts for new aircraft when the customer obtains control of the asset, which is generally upon delivery and acceptance by the customer of the fully outfitted aircr",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "general",
+          "text": "|    568 |\n| Shares purchased           |     |              |   \u2014 |     |         |     \u2014 |     |          |      \u2014 |     |          |    -637 |     |               |      \u2014 |     |               |   -637 |\n| Other comprehensive income |     |              |   \u2014 |     |         |     \u2014 |     |          |      \u2014 |     |          |       \u2014 |     |               |  1,035 |     |               |  1,035 |\n| December 31, 2025          |     | $            | 482 |     | $       | 4,403 |     | $        | 44,080 |     | $        | -22,860 |     | $             |   -483 |     | $             | 25,622 ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "general",
+          "text": "e construction of an Arleigh Burke-class (DDG-51) guided-missile destroyer.\n\nThe following represents the Marine Systems segment\u2019s total estimated contract value by major program on December 31, 2025:\n\n### COMBAT SYSTEMS\nThe Combat Systems segment\u2019s backlog consists of a mix of U.S. and international combat vehicles, weapon systems and munitions programs. The vehicle programs are generally long-term franchise programs, while the weapon systems and munitions programs tend to be shorter-term in nature. The segment\u2019s backlog was $27.2 billion on December 31, 2025, up 60.3% from $17 billion at yea",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "general",
+          "text": "42 |\n| Engineering and other services |     |      | 1,172 |     |      |   964 |     |      |   790 |\n| Total Combat Systems           |     | $    | 9,246 |     | $    | 8,997 |     | $    | 8,268 |\n\n### TECHNOLOGIES\nOur Technologies segment provides a full spectrum of services, technologies and products to a wide range of military, intelligence, federal civilian and state customers. The segment is organized into two business units \u2014 Information Technology (GDIT) and Mission Systems \u2014 with a diverse portfolio that includes:\n\n\u2022 technology solutions and mission-support services and solutions;\n",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "general",
+          "text": "ancial or offset requirements, our future revenue and earnings may be materially adversely affected.\n\n<div align='center'>24</div>\n\nRisks Relating to Our Acquisitions and Similar Investment Activities\n\nWe have made and expect to continue to make investments, including acquisitions and joint ventures, that involve risks and uncertainties. When evaluating potential acquisitions and joint ventures, we make judgments regarding the value of business opportunities, technologies and other assets, and the risks and costs of potential liabilities based on information available to us at the time of the ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "general",
+          "text": "ein by reference from the company\u2019s quarterly report on Form 10-Q for the period ended March 31, 2024, filed with the SEC on April 24, 2024)     |\n| 10.17* |     | Consulting Agreement between Mark C. Roualet and General Dynamics Corporation, effective as of May 1, 2024 (incorporated herein by reference from the company\u2019s quarterly report on Form 10-Q for the period ended June 30, 2024, filed with the SEC on July 24, 2024)##                                                                                                                                                                            ",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    },
+    "RTX (Raytheon)": {
+      "entity": "RTX (Raytheon)",
+      "total_federal": 3121052668.6100006,
+      "total_sbir": 0,
+      "total_combined": 3121052668.6100006,
+      "federal_count": 19,
+      "sbir_count": 0,
+      "edgar_count": 2,
+      "sources": [
+        "EDGAR",
+        "USAspending"
+      ],
+      "agencies": [
+        "Department of Commerce",
+        "Department of Transportation",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 1223917225.67,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "ENGINEERING SERVICES AND DEVELOPMENT LEADING TO THE DELIVERY OF THE VISIBLE INFRARED IMAGER RADIOMETER (VIRS) INSTRUMENT AND SUPPORT.",
+          "date": "2010-09-22",
+          "naics": null
+        },
+        {
+          "amount": 418348696.78,
+          "agency": "Federal Aviation Administration",
+          "description": "THIS CONTRACT IS AWARDED UNDER THE RADAR SYSTEM REPLACEMENT QUALIFIED SYSTEM LIST, ESTABLISHED IN ALIGNMENT WITH THE SECRETARY OF TRANSPORTATIONS VISI",
+          "date": "2025-12-12",
+          "naics": null
+        },
+        {
+          "amount": 252766462.78,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "EARTH OBSERVING SYSTEM DATA AND INFORMATION SYSTEM (EOSDIS) EVOLUTION AND DEVELOPMENT (EED)-3 EOSDIS EED-3 SERVICES",
+          "date": "2021-08-01",
+          "naics": null
+        },
+        {
+          "amount": 223875650.67,
+          "agency": "Federal Aviation Administration",
+          "description": "GEO 5/6 SERVICE LEASES IGF::OT::IGF",
+          "date": "2012-09-24",
+          "naics": null
+        },
+        {
+          "amount": 214514438.0,
+          "agency": "Federal Aviation Administration",
+          "description": "STARS - DELIVERY ORDER 0001 (OPS SUSTAINMENT)",
+          "date": "2021-05-26",
+          "naics": null
+        },
+        {
+          "amount": 138000000.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "PROVIDE THREE LANDIS FLIGHT INSTRUMENT UNITS AND RELATED SERVICES, INCLUDING THE DESIGN, ENGINEERING ANALYSES, DEVELOPMENT, FABRICATION, INTEGRATION, ",
+          "date": "2024-06-27",
+          "naics": null
+        },
+        {
+          "amount": 118928649.64,
+          "agency": "Federal Acquisition Service",
+          "description": "REMOTE ADVISE AND ASSIST VIRTUAL ACCOMPANY RAAVAK SERVICES SUPPORT",
+          "date": "2021-07-15",
+          "naics": null
+        },
+        {
+          "amount": 113172652.0,
+          "agency": "Federal Aviation Administration",
+          "description": "STARS - DELIVERY ORDER 0003 (SS3)",
+          "date": "2021-06-25",
+          "naics": null
+        },
+        {
+          "amount": 88560166.78,
+          "agency": "Federal Aviation Administration",
+          "description": "THE PURPOSE OF THIS ACTION IS TO ISSUE TASK ORDER 2 UNDER THE DFO2 IDIQ FOR TECHNICAL REFRESH AND ENHANCEMENT TASKS.",
+          "date": "2022-08-10",
+          "naics": null
+        },
+        {
+          "amount": 80276311.0,
+          "agency": "Federal Aviation Administration",
+          "description": "STARS - DELIVERY ORDER 0006 (SS4)",
+          "date": "2023-01-03",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2026-02-06",
+          "matched_keyword": "\"missile defense agency\""
+        },
+        {
+          "form_type": "",
+          "filed_date": "2026-01-27",
+          "matched_keyword": "Raytheon"
+        }
+      ],
+      "rag_excerpts": [],
+      "has_rag": false
+    },
+    "L3Harris": {
+      "entity": "L3Harris",
+      "total_federal": 2479910395.22,
+      "total_sbir": 0,
+      "total_combined": 2479910395.22,
+      "federal_count": 9,
+      "sbir_count": 0,
+      "edgar_count": 3,
+      "sources": [
+        "EDGAR",
+        "USAspending"
+      ],
+      "agencies": [
+        "Department of Commerce",
+        "Department of Transportation",
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 1035791035.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "TAS::80 0122::TAS DEVELOPMENT, MANUFACTURING AND SUPPORT TO WEATHER OBSERVING INSTRUMENT",
+          "date": "2004-09-15",
+          "naics": null
+        },
+        {
+          "amount": 372589497.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "OPTICAL TELESCOPE ASSEMBLY (OTA) THIS CONTRACT PROVIDES FOR ALL EFFORTS AND RESPONSIBILITIES FOR THE PERSONNEL, SERVICES, MATERIALS, EQUIPMENT, AND FA",
+          "date": "2018-11-30",
+          "naics": null
+        },
+        {
+          "amount": 340955638.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "GEOXO IMAGER (GXI) INSTRUMENT IMPLEMENTATION",
+          "date": "2023-03-23",
+          "naics": null
+        },
+        {
+          "amount": 311543938.5,
+          "agency": "Federal Aviation Administration",
+          "description": "VOICE SWITCHING AND CONTROL SYSTEMS (VSCS)",
+          "date": "2007-02-24",
+          "naics": null
+        },
+        {
+          "amount": 165486833.68,
+          "agency": "National Oceanic and Atmospheric Administration",
+          "description": "GGSS TASK ORDER 0002 - SUSTAINMENT SERVICES - 5 YEARS",
+          "date": "2023-05-11",
+          "naics": null
+        },
+        {
+          "amount": 116763415.11,
+          "agency": "Federal Aviation Administration",
+          "description": "OPERATIONAL AND SUPPORTABILITY IMPLEMENTATION SYSTEM (OASIS) II  IGF::OT::IGF",
+          "date": "2014-12-24",
+          "naics": null
+        },
+        {
+          "amount": 70739696.66,
+          "agency": "National Oceanic and Atmospheric Administration",
+          "description": "GGSS TASK ORDER 05 - GEO CLOUD COMPUTE SUBSYSTEM",
+          "date": "2024-11-04",
+          "naics": null
+        },
+        {
+          "amount": 48954473.15,
+          "agency": "National Oceanic and Atmospheric Administration",
+          "description": "GGSS TASK ORDER 0001 - PMO SERVICES - 5 YEARS",
+          "date": "2023-05-11",
+          "naics": null
+        },
+        {
+          "amount": 17085868.12,
+          "agency": "National Oceanic and Atmospheric Administration",
+          "description": "NOAA/OMAO/PIAD_THE PURCHASE OF THE AN/APY-11 RADAR SYSTEM, KNOWN AS THE MULTI-MODE RADAR (MMR) SYSTEM FOR C130J AIRCRAFT",
+          "date": "2026-02-20",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2026-02-12",
+          "matched_keyword": "\"launch services\""
+        },
+        {
+          "form_type": "",
+          "filed_date": "2026-01-29",
+          "matched_keyword": "L3Harris"
+        },
+        {
+          "form_type": "",
+          "filed_date": "2026-01-05",
+          "matched_keyword": "L3Harris"
+        }
+      ],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "Financial Statements",
+          "text": "the context otherwise requires, the terms \u201cwe,\u201d \u201cour,\u201d \u201cus,\u201d \u201cCompany\u201d and \u201cL3Harris\u201d as used in this Annual Report on Form 10-K (this \u201cReport\u201d) mean L3Harris Technologies, Inc. and its subsidiaries.\n\n### Description of Business Segments\nWe structure our operations primarily around the capabilities we provide and we report our financial results in four operating segments, which are also our reportable segments or business segments. From time to time, we acquire or divest businesses and strategically realign businesses within and across our business segments to optimize existing capabilities an",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "Financial Statements",
+          "text": "|     |      |\n| The following consolidated financial statements of L3Harris Technologies, Inc. are included in Item 8 of this Report at the page numbers referenced below:                                                                                                                                                                        |     |      |\n| Consolidated Statement of Operations\u2014 Fiscal Years EndedJanuary 2, 2026,January 3, 2025 and December 29, 2023                                                                                                                                       ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Financial Statements",
+          "text": "es |     |                                                                                                                                    |     |       92 |\n\n# PART I\n| ITEM 1. |     | BUSINESS. |\n\n#### General\nL3Harris Technologies, Inc. is the Trusted Disruptor in the defense industry. With customers\u2019 mission-critical needs in mind, we deliver end-to-end technology solutions connecting the space, air, land, sea and cyber domains in the interest of national security. We support customers in more than 100 countries, with our largest customers being various departments and agencies of the U",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Financial Statements",
+          "text": "y 28, 2020), incorporated herein by reference to Exhibit 10.4 to L3Harris Technologies, Inc.\u2019s Quarterly Report on Form 10-Q for the fiscal quarter ended April 3, 2020. (Commission File Number 1-3863)\n\n(v) L3Harris Technologies, Inc. Stock Option Award Agreement Terms and Conditions (as of February 28, 2020), incorporated herein by reference to Exhibit 10.5 to L3Harris Technologies, Inc.\u2019s Quarterly Report on Form 10-Q for the fiscal quarter ended April 3, 2020. (Commission File Number 1-3863)\n\n*(10)(f) (i) L3Harris Technologies, Inc. 2015 Equity Incentive Plan (Amended and Restated Effective ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Financial Statements",
+          "text": "23, 2023), incorporated herein by reference to Exhibit 10.2 to L3Harris Technologies, Inc.\u2019s Quarterly Report on Form 10-Q for the fiscal quarter ended March 31, 2023. (Commission File Number 1-3863)\n\n(iv) L3Harris Technologies, Inc. Stock Option Award Agreement Terms and Conditions (as of February 23, 2023), incorporated herein by reference to Exhibit 10.3 to L3Harris Technologies, Inc.\u2019s Quarterly Report on Form 10-Q for the fiscal quarter ended March 31, 2023. (Commission File Number 1-3863)\n\n*10(g) (i) L3Harris Technologies, Inc. 2024 Equity Incentive Plan, incorporated herein by reference",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Financial Statements",
+          "text": "y 28, 2020), incorporated herein by reference to Exhibit 10.4 to L3Harris Technologies, Inc.\u2019s Quarterly Report on Form 10-Q for the fiscal quarter ended April 3, 2020. (Commission File Number 1-3863)\n\n(v) L3Harris Technologies, Inc. Stock Option Award Agreement Terms and Conditions (as of February 28, 2020), incorporated herein by reference to Exhibit 10.5 to L3Harris Technologies, Inc.\u2019s Quarterly Report on Form 10-Q for the fiscal quarter ended April 3, 2020. (Commission File Number 1-3863)\n\n*(10)(f) (i) L3Harris Technologies, Inc. 2015 Equity Incentive Plan (Amended and Restated Effective ",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    },
+    "Anduril": {
+      "entity": "Anduril",
+      "total_federal": 455734252.59,
+      "total_sbir": 0,
+      "total_combined": 455734252.59,
+      "federal_count": 4,
+      "sbir_count": 0,
+      "edgar_count": 0,
+      "sources": [
+        "USAspending"
+      ],
+      "agencies": [
+        "Department of Energy",
+        "Department of Homeland Security"
+      ],
+      "federal_awards": [
+        {
+          "amount": 362974500.0,
+          "agency": "U.S. Customs and Border Protection",
+          "description": "PURCHASE OF TOWERS",
+          "date": "2025-12-25",
+          "naics": null
+        },
+        {
+          "amount": 41865735.56,
+          "agency": "U.S. Customs and Border Protection",
+          "description": "S1 APPROVED AWARD FOR DELIVERY ORDER 18",
+          "date": "2025-08-01",
+          "naics": null
+        },
+        {
+          "amount": 37029942.63,
+          "agency": "U.S. Customs and Border Protection",
+          "description": "DO# 17",
+          "date": "2024-08-28",
+          "naics": null
+        },
+        {
+          "amount": 13864074.4,
+          "agency": "Department of Energy",
+          "description": "PROCURE THE BASE YEAR COSTS WITH BASE YEAR OPERATIONS AND SUSTAINMENT, AND 5-YEAR OPERATIONS AND SUSTAINMENT SUPPORT WITH OPTIONS. PANTEX SITE. PROVID",
+          "date": "2025-11-18",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [],
+      "rag_excerpts": [],
+      "has_rag": false
+    },
+    "Axiom Space": {
+      "entity": "Axiom Space",
+      "total_federal": 343372148.77,
+      "total_sbir": 0,
+      "total_combined": 343372148.77,
+      "federal_count": 3,
+      "sbir_count": 0,
+      "edgar_count": 0,
+      "sources": [
+        "USAspending"
+      ],
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 312942400.77,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "EXPLORATION EXTRAVEHICULAR ACTIVITY SERVICE (XEVAS) ARTEMIS PROGRAM",
+          "date": "2022-09-08",
+          "naics": null
+        },
+        {
+          "amount": 30429748.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "SPECIAL STUDIES",
+          "date": "2024-09-27",
+          "naics": null
+        },
+        {
+          "amount": 0.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "PRIVATE ASTRONAUT MISSION 5, AX-5, MISSION SPECIFIC ORDER",
+          "date": "2026-01-30",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [],
+      "rag_excerpts": [],
+      "has_rag": false
+    },
+    "BAE Systems": {
+      "entity": "BAE Systems",
+      "total_federal": 828832721.8300002,
+      "total_sbir": 0,
+      "total_combined": 828832721.8300002,
+      "federal_count": 12,
+      "sbir_count": 0,
+      "edgar_count": 0,
+      "sources": [
+        "USAspending"
+      ],
+      "agencies": [
+        "Department of Homeland Security",
+        "Department of Justice",
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 307899595.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "THE WOMA REQUIREMENT WAS ISSUED AS A FULL AND OPEN COMPETITIVE PROCUREMENT TO DESIGN, ANALYZE, DEVELOP, FABRICATE, INTEGRATE, TEST, AND EVALUATE THE W",
+          "date": "2018-05-24",
+          "naics": null
+        },
+        {
+          "amount": 133618605.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "GEOXO SOUNDER INSTRUMENT",
+          "date": "2023-09-12",
+          "naics": null
+        },
+        {
+          "amount": 116283754.94,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "IGF::CL::IGF IMAGING X-RAY POLARIMETRY EXPLORER (IXPE) PHASE A",
+          "date": "2015-10-01",
+          "naics": null
+        },
+        {
+          "amount": 103083000.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "SPACE WEATHER NEXT LAGRANGE SERIES SPACECRAFT: SATELLITE BUS, SATELLITE INTEGRATION AND TEST SERVICES, SATELLITE LAUNCH SUPPORT AND COMMISSIONING SERV",
+          "date": "2025-02-24",
+          "naics": null
+        },
+        {
+          "amount": 43209872.0,
+          "agency": "Offices, Boards and Divisions",
+          "description": "R EOUSA S NOC/TECHONE SERVICES",
+          "date": "2022-10-01",
+          "naics": null
+        },
+        {
+          "amount": 29980718.34,
+          "agency": "Offices, Boards and Divisions",
+          "description": "GENERAL INTEGRATION (GI) SUPPORT LABOR",
+          "date": "2022-11-01",
+          "naics": null
+        },
+        {
+          "amount": 19722520.62,
+          "agency": "Office of Procurement Operations",
+          "description": "PROGRAM MANAGEMENT & TECHNICAL SUPPORT FOR THE RESOURCE MANAGEMENT TRANSFORMATION (RMT) OFFICE OF THE CHIEF FINANCIAL OFFICER (OCFO).",
+          "date": "2022-08-22",
+          "naics": null
+        },
+        {
+          "amount": 19032281.91,
+          "agency": "Federal Emergency Management Agency",
+          "description": "SERVICE CENTER SUPPORT",
+          "date": "2021-02-16",
+          "naics": null
+        },
+        {
+          "amount": 16401299.09,
+          "agency": "Federal Bureau of Investigation",
+          "description": "STOR 176 ITADD DEVELOPMENT & OPERATIONS SERVICES 12-MONTH LOGICAL FOLLOW-ON FY24: BAE",
+          "date": "2024-08-16",
+          "naics": null
+        },
+        {
+          "amount": 15047546.7,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "LASER PRESTABILIZATION SYSTEM (LPS) FOR THE LASER INTERFEROMETER SPACE ANTENNA (LISA) SYSTEM",
+          "date": "2022-09-06",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [],
+      "rag_excerpts": [],
+      "has_rag": false
+    },
+    "Firefly Aerospace": {
+      "entity": "Firefly Aerospace",
+      "total_federal": 423820341.95,
+      "total_sbir": 0,
+      "total_combined": 423820341.95,
+      "federal_count": 7,
+      "sbir_count": 0,
+      "edgar_count": 2,
+      "sources": [
+        "EDGAR",
+        "USAspending"
+      ],
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 112770706.09,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "COMMERCIAL LUNAR PAYLOAD SERVICES (CLPS) TASK ORDER CS-3",
+          "date": "2023-03-14",
+          "naics": null
+        },
+        {
+          "amount": 110613083.04,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "ENHAMCED LANDING AND MONILITY STUDY",
+          "date": "2021-02-04",
+          "naics": null
+        },
+        {
+          "amount": 99251932.17,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "COMMERCIAL LUNAR PAYLOAD SERVICES (CLPS)",
+          "date": "2024-12-18",
+          "naics": null
+        },
+        {
+          "amount": 57536920.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "COMMERCIAL LUNAR PAYLOAD SERVICES (CLPS) CONTRACT TASK ORDER CS-6.",
+          "date": "2025-07-29",
+          "naics": null
+        },
+        {
+          "amount": 24174004.65,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "VENTURE-CLASS ACQUISITION OF DEDICATED AND RIDESHARE (VADR) UMBRELLA TASK ORDER",
+          "date": "2023-03-29",
+          "naics": null
+        },
+        {
+          "amount": 19323865.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "COMMERCIAL LUNAR PAYLOAD SERVICES (CLPS)",
+          "date": "2023-08-25",
+          "naics": null
+        },
+        {
+          "amount": 149831.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "PHASE III SBIR 80NSSC25C0413 PLANETARY DEFENSE STUDY",
+          "date": "2025-09-30",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2025-12-15",
+          "matched_keyword": "\"space force\""
+        },
+        {
+          "form_type": "",
+          "filed_date": "2025-12-11",
+          "matched_keyword": "\"launch services\""
+        }
+      ],
+      "rag_excerpts": [],
+      "has_rag": false
+    },
+    "SAIC": {
+      "entity": "SAIC",
+      "total_federal": 85854396.34,
+      "total_sbir": 0,
+      "total_combined": 85854396.34,
+      "federal_count": 2,
+      "sbir_count": 0,
+      "edgar_count": 0,
+      "sources": [
+        "USAspending"
+      ],
+      "agencies": [
+        "Department of Transportation",
+        "General Services Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 54952755.34,
+          "agency": "Federal Highway Administration",
+          "description": "THIS IS NEW SAIC INFRASTRUCTURE TASK ORDER AND INCREMENTAL FUNDING IN THE AMOUNT OF $12,651,796.45 IS PROVIDED THROUGH 10/31/2024.",
+          "date": "2024-07-01",
+          "naics": null
+        },
+        {
+          "amount": 30901641.0,
+          "agency": "Federal Acquisition Service",
+          "description": "TACTICAL EXPLOITATION OF NATIONAL CAPABILITIES AF TENCAP HYPER INNOVATIVE OPERATIONAL PROTOTYPE ENGINEERING HOPE 20",
+          "date": "2025-07-05",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "general",
+          "text": "or fiscal 2025 and fiscal 2024 reflects a decrease in firm-fixed price type contracts due to the divestiture of the Supply Chain Business which historically had a higher proportion of these contracts.\n\nCost of Revenues Mix. We generate revenues by providing a customized mix of services to our customers. The profit generated from our service contracts is affected by the proportion of cost of revenues incurred from the efforts of our employees (which we refer to below as labor-related cost of revenues), the efforts of our subcontractors and the cost of materials used in the performance of our se",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "general",
+          "text": "|            2,599 |     | $        |   845 |     | $          |  3,444 |     | $                        |            2,707 |     | $        |   832 |     | $          |  3,539 |\n| Negotiated unfunded backlog |     |                          |           15,341 |     |          | 3,072 |     |            | 18,413 |     |                          |           16,316 |     |          | 2,908 |     |            | 19,224 |\n| Total backlog               |     | $                        |           17,940 |     | $        | 3,917 |     | $          | 21,857 |     | $                        |          ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "general",
+          "text": "|\n| David C. Ray       |     |  49 |     | Executive Vice President of the Space and Intelligence Business Group since February 2024. Mr. Ray served as Senior Vice President for the Space Business Unit from February 2021 through January 2024. Before joining SAIC, he served as President of Government and Defense at FLIR Systems from January 2018 until June 2020. Previously, he held several positions at Raytheon, including Vice President for Global Business Development and Strategy, October 2015 until December 2017; Senior Director of Business Development and Strategy, August 2013 until October ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "general",
+          "text": "st three fiscal years, see \u201cOther Key Performance Measures\u2014Contract Types\u201d in \u201cManagement\u2019s Discussion and Analysis of Financial Condition and Results of Operations\u201d in Part II, Item 7 of this report.\n\n#### Competition\nCompetition for contracts is intense, and we often compete against a large number of established multinational companies, which may have greater name recognition, financial resources and larger technical staffs than we do. We also compete against smaller, more specialized companies that concentrate their resources on particular areas, as well as the U.S. government\u2019s own capabil",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "general",
+          "text": "ternational Corporation 2013 Amended and Restated Equity Incentive Plan. Incorporated by reference to Exhibit 10.22 to the Company\u2019s Annual Report on Form 10-K as filed with the SEC on March 28, 2022.                          |\n| 10.25*  |     | Deferred Compensation Plan, effective January 1, 2015. Incorporated by reference to Exhibit 10.17 of the Company\u2019s Annual Report on Form 10-K as filed with the SEC on March 31, 2015.                                                                                                                    |\n| 10.26*  |     | SAIC Executive Severance, Change in ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "general",
+          "text": "merly SAIC Gemini, Inc.) and Leidos Holdings, Inc. (formerly SAIC, Inc.). Incorporated by reference to Exhibit 2.1 to the Company\u2019s Current Report on Form 8-K as filed with the SEC on October 1, 2013.                                                                                                                                                                                                                                                                                                                              \n Agreement and Plan of Merger, dated September 9, 2018, by and among Science Appl",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    },
+    "Rocket Lab": {
+      "entity": "Rocket Lab",
+      "total_federal": 32894002.0,
+      "total_sbir": 0,
+      "total_combined": 32894002.0,
+      "federal_count": 3,
+      "sbir_count": 0,
+      "edgar_count": 2,
+      "sources": [
+        "EDGAR",
+        "USAspending"
+      ],
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 32322522.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "VENTURE-CLASS ACQUISITION OF DEDICATED AND RIDESHARE (VADR) UMBRELLA TASK ORDER",
+          "date": "2023-03-29",
+          "naics": null
+        },
+        {
+          "amount": 546480.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "THE CONTRACTOR SHALL DEVELOP GEN 1 SOLAR SAIL MISSION CONCEPTS THAT WILL ADDRESS THE OBJECTIVES OF A FUTURE IMPLEMENTATION PLAN IN ACCORDANCE WITH THE",
+          "date": "2025-09-26",
+          "naics": null
+        },
+        {
+          "amount": 25000.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "MINIMUM GUARANTEED",
+          "date": "2024-04-25",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2026-01-22",
+          "matched_keyword": "\"launch services\""
+        },
+        {
+          "form_type": "",
+          "filed_date": "2025-12-19",
+          "matched_keyword": "\"space force\""
+        }
+      ],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "general",
+          "text": "ce services related to various acquisitions.\n\n(2) Tax Fees include fees in connection with tax consulting and compliance services for our foreign subsidiaries.\n\n<div align='center'>40</div>\n\n# PART IV\n\n## Item 15. Exhibits, Financial Statement Schedules\n(a) All financial statements and schedules are omitted for the reason that they are not required or the information is otherwise supplied in Item 8. \u201cFinancial Statements and Supplementary Data\u201d in the 2024 Form 10-K filed on February 27, 2025.\n\n(b) Exhibits\n\n| Exhibit \n Number  \n 3.1     \n 3.2     |     | Description                           ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "general",
+          "text": "extent that Rocket Lab specifically incorporates this report or a portion of it by reference. In addition, this report shall not be deemed \u201cfiled\u201d under either the Securities Act or the Exchange Act.\n\nOur Compensation Committee has reviewed and discussed the Compensation Discussion and Analysis section with management. Based on such review and discussions, the Compensation Committee recommended to the Board that this Compensation Discussion and Analysis section be included in this Amendment No. 1 to the Annual Report on Form 10-K/A for the fiscal year ended December 31, 2024.\n\nCompensation Com",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "general",
+          "text": "ce services related to various acquisitions.\n\n(2) Tax Fees include fees in connection with tax consulting and compliance services for our foreign subsidiaries.\n\n<div align='center'>40</div>\n\n# PART IV\n\n## Item 15. Exhibits, Financial Statement Schedules\n(a) All financial statements and schedules are omitted for the reason that they are not required or the information is otherwise supplied in Item 8. \u201cFinancial Statements and Supplementary Data\u201d in the 2024 Form 10-K filed on February 27, 2025.\n\n(b) Exhibits\n\n| Exhibit \n Number  \n 3.1     \n 3.2     |     | Description                           ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "general",
+          "text": "extent that Rocket Lab specifically incorporates this report or a portion of it by reference. In addition, this report shall not be deemed \u201cfiled\u201d under either the Securities Act or the Exchange Act.\n\nOur Compensation Committee has reviewed and discussed the Compensation Discussion and Analysis section with management. Based on such review and discussions, the Compensation Committee recommended to the Board that this Compensation Discussion and Analysis section be included in this Amendment No. 1 to the Annual Report on Form 10-K/A for the fiscal year ended December 31, 2024.\n\nCompensation Com",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "general",
+          "text": "|\n| 10.1\u2021   |     | Form of Indemnification Agreement (incorporated by reference to Exhibit 10.1 to the Registration Statement on Form S-4 filed by Vector Acquisition Corporation on June 25, 2021).                                                                                                                                                                                        |\n| 10.2    |     | Second Amended and Restated Registration Rights Agreement, dated as of August 25, 2021, by and among Rocket Lab USA, Inc. (formerly known as Vector Acquisition Delaware Corporation), Vector Acquisiti",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "general",
+          "text": "0.4\u2021   |     | Rocket Lab USA, Inc. 2021 Employee Stock Purchase Plan (incorporated by reference to Annex I to the proxy statement/prospectus filed by Vector Acquisition Corporation on July 21, 2021).                                                                                                                                                                                |\n| 10.5\u2021   |     | Employment Agreement, dated August 12, 2014, between Rocket Lab Limited and Peter Beck (incorporated by reference to Exhibit 10.8 to the Registration Statement on Form S-4 filed by Vector Acquisition Corp",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    },
+    "Redwire": {
+      "entity": "Redwire",
+      "total_federal": 35015838.519999996,
+      "total_sbir": 0,
+      "total_combined": 35015838.519999996,
+      "federal_count": 9,
+      "sbir_count": 0,
+      "edgar_count": 1,
+      "sources": [
+        "EDGAR",
+        "USAspending"
+      ],
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 18758726.32,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "SOLAR CRUISER: SOLAR SAIL SYSTEM (SSS) AND ACTIVE MASS TRANSLATOR (AMT)",
+          "date": "2021-06-21",
+          "naics": null
+        },
+        {
+          "amount": 7938607.6,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "ADVANCED PLANT HABITAT (APH) MISSION INTEGRATION AND OPERATIONS AND SUSTAINING ENGINEERING SERVICES FOR SPACE BIOLOGY TASK ORDER",
+          "date": "2018-03-14",
+          "naics": null
+        },
+        {
+          "amount": 3971444.33,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "IGF::OT::IGF MULTI-PURPOSE VARIABLE-GRAVITY PLATFORM THE MVP IS DESIGNED PRIMARILY FOR LIFE AND MICROGRAVITY SCIENCES RESEARCH ON THE INTERNATIONAL SP",
+          "date": "2015-07-27",
+          "naics": null
+        },
+        {
+          "amount": 3232051.03,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "POTENTIAL FOR SCALABILITY TO CAPTURE SIZEABLE MARKETS, CREATE NEW MARKETS, OR EVEN DISRUPT EXISTING EARTH-BASED TECHNOLOGIES BY TAKING ADVANTAGE OF TH",
+          "date": "2025-08-14",
+          "naics": null
+        },
+        {
+          "amount": 415628.22,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "MVP PLANT -02 (SAFETY THROUGH FLIGHT)",
+          "date": "2025-12-22",
+          "naics": null
+        },
+        {
+          "amount": 275000.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "ALTERATIONS TO STEM CELL VASCULARIZATION AND EXOSOME PRODUCTION IN MICROGRAVITY FOR HEART AND SKIN TISSUE REPAIR, FROM SIOBHAN MALANY, PHD AT MICRO-GR",
+          "date": "2025-03-20",
+          "naics": null
+        },
+        {
+          "amount": 231434.58,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "ADIPOSE TISSUE MECHANOSENSING IN TRUE MICROGRAVITY (PDR THROUGH FLIGHT)",
+          "date": "2026-01-28",
+          "naics": null
+        },
+        {
+          "amount": 140000.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "NSF",
+          "date": "2026-01-28",
+          "naics": null
+        },
+        {
+          "amount": 52946.44,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "THE INVESTIGATION IS ENTITLED ISS ADIPOSE TISSUE MECHANOSENSING IN TRUE MICROGRAVITY FROM EVANGELIA BELLAS, PHD AT TEMPLE UNIVERSITY",
+          "date": "2025-03-24",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2026-02-17",
+          "matched_keyword": "Redwire"
+        }
+      ],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "MD&A",
+          "text": "terest holders, net, and (c) depreciation expense. We believe FRE is useful to investors because it provides additional insights into the management fee driven operating profitability of our business.\n\nThe following table shows reconciliations of Total Operating Revenues to Fee-Related Revenue for the years ended December 31, 2025, 2024 and 2023, respectively:\n\n<div align='center'>95</div>\n\n|                                         |     | Year Ended December 31, |     2025 |     |   |     2024 |     |   |    2023 |\n|:----------------------------------------|:----|:------------------------|---",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "Financial Statements",
+          "text": "mpany is currently evaluating the impact of adopting ASU 2025-11.\n\n#### 3. Revenues\nFor the years ended December 31, 2025, 2024 and 2023, management fees and incentive fees consisted of the following:\n\n|                                    | Management fees | Year Ended December 31, |    2025 |     |   |    2024 |     |   |    2023 |\n|:-----------------------------------|:----------------|:------------------------|--------:|:----|:--|--------:|:----|:--|--------:|\n| Management fees, net               |                 | $                       | 407,978 |     | $ | 386,954 |     | $ | 360,888 |",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Risk Factors",
+          "text": "cordingly, may not be cash generative for a prolonged period. Recourse against the contractor may be subject to liability caps or may be subject to default or insolvency on the part of the contractor.\n\n\u2022 The management of the business or operations of an infrastructure asset may be contracted to a third-party management company unaffiliated with us. Although it would be possible to replace any such operator, the failure of such an operator to adequately perform its duties or to act in ways that are in our best interest, or the breach by an operator of applicable agreements or laws, rules and r",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Risk Factors",
+          "text": ". Our board of directors has approved a share repurchase plan that may be used to repurchase shares of GCMG\u2019s outstanding Class A common stock in an amount up to $255 million, as of February 16, 2026. Any repurchases of our stock or other transactions covered by the excise tax described above are potentially subject to this excise tax, which could increase our costs and adversely affect our operating results.\n\nFederal, state and foreign anti-corruption and sanctions laws create the potential for significant liabilities and penalties and reputational harm.\n\nWe are also subject to a number of la",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Business Overview",
+          "text": "to make our investment strategies more accessible to individual investors.\n\n<div align='center'>15</div>\n\nScale Our Platform\u2019s Origination Potential and Build New, Differentiated Investment Offerings\n\nWhile we pride ourselves on the breadth of our investment offering, we believe that we can further leverage our history, relationships and breadth to originate more differentiated dealflow on behalf of our clients. In addition to successfully deploying more capital into our existing strategies, a key to our past growth has been pursuing innovative investment strategies that complement our incumbe",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Business Overview",
+          "text": "e and Asia to support our growing client base.\n\n1 For comparison purposes, presented as if the Mosaic Acquisitions 2020, L.P. repurchase occurred as of December 31, 2020.\n\n<div align='center'>10</div>\n\nIn January 2014, we added complementary private markets capabilities through our acquisition of the Customized Fund Investment Group from Credit Suisse Group AG, which was established in 1999. The acquisition added private equity, infrastructure and real estate investment strategies to our business and has been a success both economically and culturally with a commitment to a \u201cone firm\u201d model th",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    },
+    "Palantir": {
+      "entity": "Palantir",
+      "total_federal": 70731243.64000003,
+      "total_sbir": 0,
+      "total_combined": 70731243.64000003,
+      "federal_count": 15,
+      "sbir_count": 0,
+      "edgar_count": 2,
+      "sources": [
+        "EDGAR",
+        "USAspending"
+      ],
+      "agencies": [
+        "Department of Agriculture",
+        "Department of Homeland Security",
+        "Department of Housing and Urban Development",
+        "Department of Justice",
+        "Department of State",
+        "Department of Transportation",
+        "Department of Veterans Affairs",
+        "Department of the Treasury",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 14244448.96,
+          "agency": "Internal Revenue Service",
+          "description": "IT SERVICES. UNIFIED APPLICATION PROGRAMMING INTERFACE (API) MAKES IRS DATA EASILY ACCESSIBLE TO ANY APP BY PROVIDING A SEMANTIC LAYER THAT STANDARDIZ",
+          "date": "2025-09-24",
+          "naics": null
+        },
+        {
+          "amount": 13622087.7,
+          "agency": "Department of Veterans Affairs",
+          "description": "NATIONAL CENTER FOR VETERANS ANALYSIS AND STATISTICS PLATFORM",
+          "date": "2025-09-30",
+          "naics": null
+        },
+        {
+          "amount": 12162578.25,
+          "agency": "Animal and Plant Health Inspection Service",
+          "description": "THE OBJECTIVE OF THIS ACTION IS TO OBTAIN LICENSE AND SUPPORT FOR PALANTIR SOFTWARE SO THAT IT MAY CONTINUE TO BE USED AND SO THAT SOFTWARE UPDATES WI",
+          "date": "2022-01-28",
+          "naics": null
+        },
+        {
+          "amount": 8073227.34,
+          "agency": "Department of State",
+          "description": "PALANTIR PROJECT - OFFICE OF THE SECRETARY",
+          "date": "2025-09-30",
+          "naics": null
+        },
+        {
+          "amount": 5250517.59,
+          "agency": "Federal Aviation Administration",
+          "description": "G07A02.01. ASIAS. FY23 F&E FUNDS TO APPLY FOR THE NEW TASK ORDER #TBD FOR 75 SOFTWARE LICENSES/CORES ($507,655.44) FOR SERVICES ($209,888.91)",
+          "date": "2024-09-17",
+          "naics": null
+        },
+        {
+          "amount": 5206463.35,
+          "agency": "Department of State",
+          "description": "PALANTIR PROJECT - GCFS STATEINSIGHT",
+          "date": "2025-09-30",
+          "naics": null
+        },
+        {
+          "amount": 4729656.52,
+          "agency": "Offices, Boards and Divisions",
+          "description": "CASE360 SOLUTIONS",
+          "date": "2025-09-30",
+          "naics": null
+        },
+        {
+          "amount": 2595809.71,
+          "agency": "Federal Aviation Administration",
+          "description": "PALANTIR LICENSES AND SERVICES IN SUPPORT OF THE FAA SAFETY DATA TRANSFORMATION CHALLENGE.",
+          "date": "2024-12-23",
+          "naics": null
+        },
+        {
+          "amount": 2052069.5,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "INTEGRATION OF SAFETY-RELATED DATA SOURCES, RISK FRAMEWORK DEVELOPMENT, AND COMPLIANCE WITH IL-5 SECURITY STANDARDS IN SUPPORT OF THE NASA MISSION AND",
+          "date": "2026-03-02",
+          "naics": null
+        },
+        {
+          "amount": 1648748.79,
+          "agency": "Department of State",
+          "description": "FOUNDRY DATA MANAGEMENT FOR OFFICE OF BUILDING OPERATIONS",
+          "date": "2025-09-30",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2026-02-17",
+          "matched_keyword": "Palantir"
+        },
+        {
+          "form_type": "",
+          "filed_date": "2026-02-02",
+          "matched_keyword": "Palantir"
+        }
+      ],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "Financial Statements",
+          "text": "5,507 |     |   | 100 | % |     | $      | 2,225,012 |     |   | 100 | % |\n\n\u2014\u2014\u2014\u2014\u2014\n\n(1) No other country represented 10% or more of total revenue for the years ended December 31, 2025 , 2024, or 2023 .\n\n<div align='center'>113\n\nPalantir Technologies Inc.\n\nNotes to Consolidated Financial Statements (continued)</div>\n\nProperty and equipment, net is attributed to the Company\u2019s office locations as follows (in thousands, except percentages):\n\n| Property and equipment, net:      |     | As of December 31, \n 2025               \n Amount             |        |     | % |     |   |     | 2024   \n Amount |",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "Financial Statements",
+          "text": "generally recognized over the contract term on a ratable basis.\n\n<div align='center'>93\n\nPalantir Technologies Inc.\n\nNotes to Consolidated Financial Statements (continued)</div>\n\nProfessional Services\n\nThe Company\u2019s professional services support the customers\u2019 use of the software platforms and include, as needed, on-demand user support, user-interface configuration, training, and ongoing ontology and data modeling support. Professional services contracts typically include the provision of on-demand professional services for the duration of the contractual term, which may be coterminous or non-",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Financial Statements",
+          "text": "|     | 333-248413 |     |    10.9 |     | September 14, 2020 |\n| 10.8+          |     | Security Program Continuation Agreement between the registrant and Alexander Karp dated June 5, 2019.                                                                                                                                                                                                                                                                                                                  |     | S-1/A                     |     | 333-248413 |     |   10.10 |     | September 14, 2020 |\n| 19.1",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Financial Statements",
+          "text": "inimum liquidity of $ 50.0million, and certain limitations on liens and indebtedness. The Company was in compliance with all covenants associated with the 2014 Credit Facility as of December 31, 2025.\n\n#### 7. Leases\nThe Company has operating leases primarily for corporate office space. Certain lease agreements contain renewal options, rent abatement, and escalation clauses that are factored into our determination of lease payments when appropriate. The Company's leases have remaining terms up to March 2035, some of which include oneor more options to extend. Additionally, some lease contracts",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Financial Statements",
+          "text": "|     | 333-248413 |     |    10.9 |     | September 14, 2020 |\n| 10.8+          |     | Security Program Continuation Agreement between the registrant and Alexander Karp dated June 5, 2019.                                                                                                                                                                                                                                                                                                                  |     | S-1/A                     |     | 333-248413 |     |   10.10 |     | September 14, 2020 |\n| 19.1",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Financial Statements",
+          "text": "ting and financing activities                                        |     |                          |            |     |      |            |     |      |            |\n| Accrued taxes related to net share settlement of equity awards                    |     | $                        |          \u2014 |     | $    |     84,207 |     | $    |          \u2014 |\n\n<div align='center'>The accompanying notes are an integral part of these consolidated financial statements.\n\n89\n\nPalantir Technologies Inc.\n\nNotes to Consolidated Financial Statements</div>\n\n#### 1. Organization\nPalantir Technologies Inc. (includ",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    },
+    "Planet Labs": {
+      "entity": "Planet Labs",
+      "total_federal": 14691003.6,
+      "total_sbir": 0,
+      "total_combined": 14691003.6,
+      "federal_count": 3,
+      "sbir_count": 0,
+      "edgar_count": 5,
+      "sources": [
+        "EDGAR",
+        "USAspending"
+      ],
+      "agencies": [
+        "Department of the Interior",
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 13500000.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "COMMERCIAL SATELLITE DATA ACQUISITION (CSDA) PROGRAM. TASK ORDER FOR ELECTRO OPTICAL TASKING DATA.",
+          "date": "2025-11-25",
+          "naics": null
+        },
+        {
+          "amount": 900000.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "COMMERCIAL SATELLITE DATA ACQUISITION (CSDA) PROGRAM. TASK ORDER FOR DISASTER RESPONSE SATELLITE DATA",
+          "date": "2025-11-25",
+          "naics": null
+        },
+        {
+          "amount": 291003.6,
+          "agency": "Office of Surface Mining, Reclamation and Enforcement",
+          "description": "PLANET LABS DAILY IMAGERY",
+          "date": "2022-12-30",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2026-02-05",
+          "matched_keyword": "Planet Labs"
+        },
+        {
+          "form_type": "",
+          "filed_date": "2026-01-23",
+          "matched_keyword": "Planet Labs"
+        },
+        {
+          "form_type": "",
+          "filed_date": "2026-01-16",
+          "matched_keyword": "Planet Labs"
+        },
+        {
+          "form_type": "",
+          "filed_date": "2026-01-12",
+          "matched_keyword": "Planet Labs"
+        },
+        {
+          "form_type": "",
+          "filed_date": "2025-12-10",
+          "matched_keyword": "BlackSky"
+        }
+      ],
+      "rag_excerpts": [],
+      "has_rag": false
+    },
+    "Maxar": {
+      "entity": "Maxar",
+      "total_federal": 16511316.56,
+      "total_sbir": 0,
+      "total_combined": 16511316.56,
+      "federal_count": 5,
+      "sbir_count": 0,
+      "edgar_count": 0,
+      "sources": [
+        "USAspending"
+      ],
+      "agencies": [
+        "Department of Agriculture",
+        "Department of Commerce",
+        "Department of Justice",
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 7373219.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "SAMPLR: SAMPLE ACQUISITION, MORPHOLOGY FILTERING, AND PROBING OF LUNAR REGOLITH SELECTED UNDER THE NASA RESEARCH OPPORTUNITIES IN SPACE AND EARTH SCIE",
+          "date": "2020-01-10",
+          "naics": null
+        },
+        {
+          "amount": 4993686.0,
+          "agency": "National Oceanic and Atmospheric Administration",
+          "description": "EO14042 U.S. NATIONAL ICE CENTER (USNIC) SYNTHETIC APERTURE RADAR (SAR) DATA",
+          "date": "2021-12-06",
+          "naics": null
+        },
+        {
+          "amount": 2298528.56,
+          "agency": "Under Secretary for Farm and Foreign Agricultural Services",
+          "description": "HIGH RESOLUTION SATELLITE IMAGERY FOR SELECT AREAS OF INTEREST (AOI)",
+          "date": "2023-09-28",
+          "naics": null
+        },
+        {
+          "amount": 1399933.0,
+          "agency": "Federal Bureau of Investigation",
+          "description": "ASTRO-ROVER MAINTENANCE - OTD/TTU",
+          "date": "2023-09-22",
+          "naics": null
+        },
+        {
+          "amount": 445950.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "PPE - TTO 026",
+          "date": "2024-02-26",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [],
+      "rag_excerpts": [],
+      "has_rag": false
+    },
+    "Shield AI": {
+      "entity": "Shield AI",
+      "total_federal": 6795534.22,
+      "total_sbir": 0,
+      "total_combined": 6795534.22,
+      "federal_count": 3,
+      "sbir_count": 0,
+      "edgar_count": 0,
+      "sources": [
+        "USAspending"
+      ],
+      "agencies": [
+        "Department of Homeland Security"
+      ],
+      "federal_awards": [
+        {
+          "amount": 3452883.28,
+          "agency": "U.S. Coast Guard",
+          "description": "TASK ORDER FOR MR-UAS DEPLOYMENT SERVICES FOR CG NATIONAL SECURITY CUTTERS.",
+          "date": "2025-12-08",
+          "naics": null
+        },
+        {
+          "amount": 2447083.48,
+          "agency": "U.S. Coast Guard",
+          "description": "TASK ORDER FOR MR-UAS DEPLOYMENT SERVICES FOR CG NATIONAL SECURITY CUTTERS.",
+          "date": "2026-02-11",
+          "naics": null
+        },
+        {
+          "amount": 895567.46,
+          "agency": "U.S. Coast Guard",
+          "description": "TASK ORDER FOR MR-UAS DEPLOYMENT SERVICES FOR CG NATIONAL SECURITY CUTTERS.",
+          "date": "2026-02-04",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [],
+      "rag_excerpts": [],
+      "has_rag": false
+    },
+    "Capella Space": {
+      "entity": "Capella Space",
+      "total_federal": 209360.0,
+      "total_sbir": 0,
+      "total_combined": 209360.0,
+      "federal_count": 1,
+      "sbir_count": 0,
+      "edgar_count": 0,
+      "sources": [
+        "USAspending"
+      ],
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 209360.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "COMMERCIAL SATELLITE DATA ACQUISITION (CSDA) PROGRAM. TASK ORDER FOR DISASTER RESPONSE SATELLITE DATA",
+          "date": "2025-11-25",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [],
+      "rag_excerpts": [],
+      "has_rag": false
+    },
+    "BlackSky": {
+      "entity": "BlackSky",
+      "total_federal": 178125.0,
+      "total_sbir": 0,
+      "total_combined": 178125.0,
+      "federal_count": 1,
+      "sbir_count": 0,
+      "edgar_count": 1,
+      "sources": [
+        "EDGAR",
+        "USAspending"
+      ],
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 178125.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "COMMERCIAL SATELLITE DATA ACQUISITION (CSDA) PROGRAM. TASK ORDER FOR DISASTER RESPONSE SATELLITE DATA.",
+          "date": "2025-11-25",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2025-12-12",
+          "matched_keyword": "BlackSky"
+        }
+      ],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "general",
+          "text": "0, 2024. During the three months ended March 31, 2023, the Company expensed $0.2 million related to costs incurred by WS Services for Wholesome\u2019s use of a warehouse space for storage of raw materials. The Company had a liability to WS Services of approximately $0.1 million as of December 31, 2023\n\n| Item 14. | Principal Accounting Fees and Services. |\n\nThe following table presents the aggregate fees billed for professional services rendered by Ernst & Young LLP( New York, NY, PCAOB ID 42) for the fiscal years ended December 31, 2022 and December 31, 2023.\n\n|                       | Type of Fee",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "general",
+          "text": "essments of individual performance and value to the Company, and other subjective factors in establishing and approving the various elements of our executive compensation program for fiscal year 2023. Use of Market Compensation Data; 2023 Peer Companies We are a global food company providing access to high-quality plant-based sweeteners, flavor enhancers and other foods through our diverse portfolio of trusted brands and delicious products. Our management must therefore manage our growth with a diverse portfolio of brands/products, and the peer group identified by Korn Ferry includes companies",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "general",
+          "text": "ue of RSUs and restricted stock is measured at the market price of the Company\u2019s stock on the date of grant. The fair value of share-based award grants is amortized to expense over the vesting period. Effect of Accounting and Tax Treatment When determining the components of the compensation paid to our executive officers, we review the anticipated accounting and tax consequences to us and the executive officers, including: the recognition of share-based compensation; Section 162(m) of the Code which imposes a limit on the amount of compensation that we may deduct in any one year with respect t",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "general",
+          "text": "Amendment No. 1 to Purchase Agreement dated as of February 12,                                                                                                                                                                               \n 2020 by and among Act II Global Acquisition Corp., Flavors Holdings Inc., MW Holdings I LLC, MW Holdings III LLC and Mafco Foreign Holdings, Inc. (incorporated by reference to Exhibit 2.1 of Act II\u2019s Current Report on Form 8-K, filed    \n with the SEC on February 13, 2020).                                                                                       ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "general",
+          "text": "., MW Holdings I LLC, MW Holdings III LLC and Mafco Foreign Holdings, Inc. (incorporated by reference to Exhibit 2.1 of Act II\u2019s     \n Current Report on Form 8-K, filed with the SEC on June 16, 2020).                                                                                                                                                                            |\n| 2.5#\u2020       |     | Equity Purchase Agreement, dated as of November 10, 2020, by                                                                                                                                                ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "general",
+          "text": "Amendment No. 1 to Purchase Agreement dated as of February 12,                                                                                                                                                                               \n 2020 by and among Act II Global Acquisition Corp., Flavors Holdings Inc., MW Holdings I LLC, MW Holdings III LLC and Mafco Foreign Holdings, Inc. (incorporated by reference to Exhibit 2.1 of Act II\u2019s Current Report on Form 8-K, filed    \n with the SEC on February 13, 2020).                                                                                       ",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    },
+    "Varda Space": {
+      "entity": "Varda Space",
+      "total_federal": 25000.0,
+      "total_sbir": 0,
+      "total_combined": 25000.0,
+      "federal_count": 1,
+      "sbir_count": 0,
+      "edgar_count": 0,
+      "sources": [
+        "USAspending"
+      ],
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "federal_awards": [
+        {
+          "amount": 25000.0,
+          "agency": "National Aeronautics and Space Administration",
+          "description": "MINIMUM GUARANTEED",
+          "date": "2024-03-15",
+          "naics": null
+        }
+      ],
+      "sbir_awards": [],
+      "edgar_filings": [],
+      "rag_excerpts": [],
+      "has_rag": false
+    },
+    "AeroVironment": {
+      "entity": "AeroVironment",
+      "total_federal": 0,
+      "total_sbir": 0,
+      "total_combined": 0,
+      "federal_count": 0,
+      "sbir_count": 0,
+      "edgar_count": 3,
+      "sources": [
+        "EDGAR"
+      ],
+      "agencies": [],
+      "federal_awards": [],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2026-02-23",
+          "matched_keyword": "AeroVironment"
+        },
+        {
+          "form_type": "",
+          "filed_date": "2025-12-10",
+          "matched_keyword": "\"space force\""
+        },
+        {
+          "form_type": "",
+          "filed_date": "2025-12-09",
+          "matched_keyword": "\"space force\""
+        }
+      ],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "Financial Statements",
+          "text": "|\n| \u200b        | \u200b | \u200b                                                                                                                                                                                                                                                     |\n| 10.2#(1) | \u200b | AeroVironment, Inc. 2006 Equity Incentive Plan                                                                                                                                                                                                        |\n| 10.3#(4) | \u200b | AeroVironment, Inc. 2006 Equity Incentive Plan, as ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "Financial Statements",
+          "text": "mended and restated effective September 29, 2011                                                                                                                                                  |\n\n127\n\n| 10.4#(5)  | \u200b | AeroVironment, Inc. 2006 Equity Incentive Plan, as amended and restated effective September 30, 2016                                                                                                                                               |\n| Exhibit   \n Number    |   | Exhibit                                                                                                  ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Financial Statements",
+          "text": "| $ |    2,009 | \u200b |\n| Issuances of inventory to property and equipment, ISR in-service assets                                                        | \u200b | \u200b                     |       \u2014 | \u200b | \u200b |        \u2014 | \u200b | \u200b |    6,306 | \u200b |\n| Acquisitions of property and equipment included in accounts payable                                                            | \u200b | $                     |   2,204 | \u200b | $ |      986 | \u200b | $ |      721 | \u200b |\n\nSee accompanying notes to consolidated financial statements.\n\n83\n\n#### AEROVIRONMENT, INC.\u200bNOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS\u200b1.           Organ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Financial Statements",
+          "text": "Association and Citibank, N.A, as co-syndication agents for the Term A facility. |\n| 10.48(22)   | \u200b | Joinder Agreement, dated October 30, 2023, between AeroVironment, Inc. and Bank of America, N.A.                                                                                                                                                                                                                                                                                                                                                |\n| 10.49\u01c2*(11) | \u200b | Share Purchase Agreement, dated December 3,",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Financial Statements",
+          "text": "|\n| \u200b        | \u200b | \u200b                                                                                                                                                                                                                                                     |\n| 10.2#(1) | \u200b | AeroVironment, Inc. 2006 Equity Incentive Plan                                                                                                                                                                                                        |\n| 10.3#(4) | \u200b | AeroVironment, Inc. 2006 Equity Incentive Plan, as ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Financial Statements",
+          "text": "mended and restated effective September 29, 2011                                                                                                                                                  |\n\n127\n\n| 10.4#(5)  | \u200b | AeroVironment, Inc. 2006 Equity Incentive Plan, as amended and restated effective September 30, 2016                                                                                                                                               |\n| Exhibit   \n Number    |   | Exhibit                                                                                                  ",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    },
+    "Kratos Defense": {
+      "entity": "Kratos Defense",
+      "total_federal": 0,
+      "total_sbir": 0,
+      "total_combined": 0,
+      "federal_count": 0,
+      "sbir_count": 0,
+      "edgar_count": 1,
+      "sources": [
+        "EDGAR"
+      ],
+      "agencies": [],
+      "federal_awards": [],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2026-02-23",
+          "matched_keyword": "\"space force\""
+        }
+      ],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "MD&A",
+          "text": "|     | F-8 |\n| Notes to Consolidated Financial Statements                                                                                           |     | F-9 |\n\n<div align='center'>F-1</div>\n\nREPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM\n\nTo the shareholders and the Board of Directors of Kratos Defense & Security Solutions, Inc.\n\nOpinions on the Financial Statements and Internal Control over Financial Reporting\n\nWe have audited the accompanying consolidated balance sheets of Kratos Defense & Security Solutions, Inc. and subsidiaries (the \"Company\") as of December 28, 2025 and Dece",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "MD&A",
+          "text": "ted Financial Statements.\n\nF-8</div>\n\n#### KRATOS DEFENSE & SECURITY SOLUTIONS, INC.\n\n### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS\nNote 1. Organization and Summary of Significant Accounting Policies\n\nAll references to the \u201cCompany\u201d and \u201cKratos\u201d refer to Kratos Defense & Security Solutions, Inc., a Delaware corporation,\n\nand its subsidiaries.\n\n(a) Description of Business\n\nKratos is a technology, products, system and software company addressing the defense, national security, and commercial markets. Kratos makes true internally funded research, development, capital and other investments, to ra",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "MD&A",
+          "text": "|     | S-8  |     | 05/24/2023   \n (333-272172) |     |  99.1 |     |    |\n| 10.23\n\n#  |     | Kratos Defense & Security Solutions, Inc. 2023 Employee Stock Purchase Plan                                                                                                                                                                                                                                          |     | S-8  |     | 05/24/2023   \n (333-272172) |     |  99.2 |     |    |\n| 10.24\n\n#  |     | Employment Agreement, effective January 1, 2023 by and between Kratos Defense and Security Systems,",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "MD&A",
+          "text": "2.1     |     | Stock Purchase Agreement, dated February 28, 2018 among Kratos Defense & Security Solutions, Inc., Kratos Public Safety Security Solutions, Inc. and Securitas Electronic Security, Inc.                                                                                      |     | 10-Q            |     | 05/10/2018             \n (001-34460)            |     |     2.2 |     |           |\n| 2.2***  |     | Purchase Agreement, dated February 27, 2019, by and among Kratos Defense & Security Solutions, Inc., Shirley Brostmeyer, (\u201cSB\u201d), Joseph Brostmeyer (\u201cJB\u201d), certain trusts establishe",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "MD&A",
+          "text": "2.1     |     | Stock Purchase Agreement, dated February 28, 2018 among Kratos Defense & Security Solutions, Inc., Kratos Public Safety Security Solutions, Inc. and Securitas Electronic Security, Inc.                                                                                      |     | 10-Q            |     | 05/10/2018             \n (001-34460)            |     |     2.2 |     |           |\n| 2.2***  |     | Purchase Agreement, dated February 27, 2019, by and among Kratos Defense & Security Solutions, Inc., Shirley Brostmeyer, (\u201cSB\u201d), Joseph Brostmeyer (\u201cJB\u201d), certain trusts establishe",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "MD&A",
+          "text": "ted Financial Statements.\n\nF-8</div>\n\n#### KRATOS DEFENSE & SECURITY SOLUTIONS, INC.\n\n### NOTES TO CONSOLIDATED FINANCIAL STATEMENTS\nNote 1. Organization and Summary of Significant Accounting Policies\n\nAll references to the \u201cCompany\u201d and \u201cKratos\u201d refer to Kratos Defense & Security Solutions, Inc., a Delaware corporation,\n\nand its subsidiaries.\n\n(a) Description of Business\n\nKratos is a technology, products, system and software company addressing the defense, national security, and commercial markets. Kratos makes true internally funded research, development, capital and other investments, to ra",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    },
+    "BWX Technologies": {
+      "entity": "BWX Technologies",
+      "total_federal": 0,
+      "total_sbir": 0,
+      "total_combined": 0,
+      "federal_count": 0,
+      "sbir_count": 0,
+      "edgar_count": 1,
+      "sources": [
+        "EDGAR"
+      ],
+      "agencies": [],
+      "federal_awards": [],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2026-02-20",
+          "matched_keyword": "Maxar"
+        }
+      ],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "Financial Statements",
+          "text": "Item 8. FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA\n\n### REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM\nTo the Stockholders and the Board of Directors of BWX Technologies, Inc.:\n\n### Opinion on the Financial Statements\nWe have audited the accompanying consolidated balance sheets of BWX Technologies, Inc. and subsidiaries (the \"Company\") as of December 31, 2025 and 2024, the related consolidated statements of income, comprehensive income, stockholders' equity, and cash flows for each of the three years in the period ended December 31, 2025, and the related notes (collectively referred ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "Business Overview",
+          "text": "Item 1. BUSINESS\n\n#### General\nBWX Technologies, Inc. is a specialty manufacturer of nuclear components, a developer of nuclear technologies and a service provider with an operating history of more than 100 years. Our core businesses focus on the design, engineering and manufacture of precision naval nuclear components, nuclear reactors and nuclear fuel for the U.S. Government. We also provide special nuclear materials processing, environmental site restoration services, products and services to customers in the nuclear power industry, critical medical radioisotopes and radiopharmaceuticals an",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Business Overview",
+          "text": "Item 1. BUSINESS\n\n#### General\nBWX Technologies, Inc. is a specialty manufacturer of nuclear components, a developer of nuclear technologies and a service provider with an operating history of more than 100 years. Our core businesses focus on the design, engineering and manufacture of precision naval nuclear components, nuclear reactors and nuclear fuel for the U.S. Government. We also provide special nuclear materials processing, environmental site restoration services, products and services to customers in the nuclear power industry, critical medical radioisotopes and radiopharmaceuticals an",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "MD&A",
+          "text": "we operate in capital-intensive industries and rely on large contracts for a substantial amount of our revenues. We operate in two reportable segments: Government Operations and Commercial Operations. We are currently exploring growth strategies across our segments through strategic investments and acquisitions to expand and complement our existing businesses. We would expect to fund these opportunities with cash generated from operations or by raising additional capital through debt, equity or some combination thereof.\n\nOutlook\n\nWe expect to recognize approximately 40% of the revenue associat",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Business Overview",
+          "text": "Item 1. BUSINESS\n\n#### General\nBWX Technologies, Inc. is a specialty manufacturer of nuclear components, a developer of nuclear technologies and a service provider with an operating history of more than 100 years. Our core businesses focus on the design, engineering and manufacture of precision naval nuclear components, nuclear reactors and nuclear fuel for the U.S. Government. We also provide special nuclear materials processing, environmental site restoration services, products and services to customers in the nuclear power industry, critical medical radioisotopes and radiopharmaceuticals an",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Financial Statements",
+          "text": "|\n| 10.9*   |     | BWX Technologies, Inc. 2020 Omnibus Incentive plan (incorporated by reference to Appendix B to the Company's Proxy Statement, dated March 17, 2020 (File No. 1-34658)).                                                                                                                                                                                                                                     |\n| 10.10*  |     | Form of Director and Officer Indemnification Agreement entered into between the Company and each of its directors and selected officers effective July 1, 2015 (inco",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    },
+    "Spire Global": {
+      "entity": "Spire Global",
+      "total_federal": 0,
+      "total_sbir": 0,
+      "total_combined": 0,
+      "federal_count": 0,
+      "sbir_count": 0,
+      "edgar_count": 2,
+      "sources": [
+        "EDGAR"
+      ],
+      "agencies": [],
+      "federal_awards": [],
+      "sbir_awards": [],
+      "edgar_filings": [
+        {
+          "form_type": "",
+          "filed_date": "2025-12-17",
+          "matched_keyword": "\"satellite constellation\""
+        },
+        {
+          "form_type": "",
+          "filed_date": "2025-11-26",
+          "matched_keyword": "\"satellite constellation\""
+        }
+      ],
+      "rag_excerpts": [
+        {
+          "label": "Business Overview",
+          "section": "Financial Statements",
+          "text": "board does not meet the definition of a license to intellectual property as the customer is not able to take possession of the underlying software or contract with a third party to host the dashboard.\n\nTraining, Implementation, and Other Professional Services \u2014Training, implementation, and professional services revenue is recognized as control of these services is transferred to customers.\n\nSubscription and Support Revenue Recognition \u2014Subscription and support revenues are comprised of fees that provide customers with access to software licenses and related support and updates during the term ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Business Overview",
+          "section": "MD&A",
+          "text": "|                                    | $                       |   10,417 |     | $ |    3,748 |     | $      |   6,669 |     |     | 178 | % |\n| Collaboration and license revenue                           |                                    |                         |      872 |     |   |      460 |     |        |     412 |     |     |  90 | % |\n| Subscription, support, and professional services revenue    |                                    | $                       |    1,405 |     | $ |        \u2014 |     |        |   1,405 |     |     |     | * |\n| Total revenues                            ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Risk Factors",
+          "text": "requirements available to emerging growth companies, this could make our securities less attractive to investors and may make it more difficult to compare our performance with other public companies.\n\nWe are an \u201cemerging growth company\u201d within the meaning of the Securities Act, as modified by the Jumpstart Our Business Startups Act of 2012 (the \u201c JOBS Act \u201d), and may take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth companies for as long as we continue to be an emerging growth company, including, ",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Government Contracts",
+          "section": "Business Overview",
+          "text": "her fees to BeHealth. We have a buyout option in the assigned license agreement under which we may pay UVA LVG a lump sum of $1.0 million in exchange for a perpetual royalty-free license in the field.\n\nThe underlying license from UVA LVG will continue in perpetuity unless terminated in accordance with the terms of the assigned license agreement, under which UVA LVG may terminate the license upon certain breaches by us of the terms of the license, and we may terminate the license at any time upon 30 days\u2019 written notice to UVA LVG.\n\n#### Emerging Growth Company Status (JOBS Act)\nSection 102(b)(",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Business Overview",
+          "text": "e, we may not be able to complete this study and other studies.\n\n#### Key Elements of Our Growth Strategy\nOur immediate strategy is to continue our strategic process to explore strategic alternatives.\n\nWe have initiated a process to explore a range of strategic alternatives to maximize shareholder value and have engaged professional advisors, including an investment bank, to act as strategic advisors for this process. Potential strategic alternatives that may be evaluated include a sale or merger of the Company, the sale of all or a portion of the Company\u2019s assets and/or intellectual property,",
+          "form_type": "10-K"
+        },
+        {
+          "label": "Growth Strategy",
+          "section": "Financial Statements",
+          "text": "President and Chief Executive Officer, or \u201c CEO \u201d. The Company views its operations as and manages its business in oneoperating segment operating exclusively in the US.\n\nEmerging Growth Company Status\n\nThe Jumpstart Our Business Startups Act of 2012 permits an emerging growth company, or \u201c EGC \u201d, such as us to take advantage of an extended transition period to comply with the new or revised accounting standards applicable to public companies until those standards would otherwise apply to private companies. The Company has elected to use this extended transition period under the JOBS Act until ",
+          "form_type": "10-K"
+        }
+      ],
+      "has_rag": true
+    }
+  },
   "db_stats": {
     "sbir_awards": 0,
     "federal_awards": 590,
