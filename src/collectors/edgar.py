@@ -19,7 +19,7 @@ import json
 from datetime import datetime, timedelta
 from typing import Optional
 
-from src.config import EDGAR_KEYWORDS, ALL_TRACKED_COMPANIES
+from src.config import EDGAR_KEYWORDS, ALL_TRACKED_COMPANIES, is_edgar_relevant
 
 
 EFTS_BASE = "https://efts.sec.gov/LATEST/search-index"
@@ -224,7 +224,16 @@ def collect_space_defense_filings(
         
         time.sleep(0.5)
     
-    print(f"\n✓ Total EDGAR filings collected: {len(all_filings)}")
+    # Filter out known false positives
+    before_filter = len(all_filings)
+    all_filings = [f for f in all_filings if is_edgar_relevant(f.get("company_name", ""))]
+    filtered_count = before_filter - len(all_filings)
+    
+    if filtered_count:
+        print(f"  Filtered out {filtered_count} irrelevant filings")
+    
+    print(f"\n✓ Total EDGAR filings collected: {len(all_filings)} "
+          f"({before_filter} before filtering)")
     return all_filings
 
 

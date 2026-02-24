@@ -9,6 +9,8 @@ Usage:
     python run.py                    # Full pipeline: collect + briefing
     python run.py --collect-only     # Just fetch new data
     python run.py --briefing-only    # Just generate briefing from existing data
+    python run.py --ingest-filings   # Download & index SEC filings into vector DB
+    python run.py --rag-stats        # Show what's in the vector store
     python run.py --stats            # Show database statistics
     python run.py --company "SpaceX" # Deep dive on a specific company
 """
@@ -155,6 +157,8 @@ def main():
     )
     parser.add_argument("--collect-only", action="store_true", help="Only collect data")
     parser.add_argument("--briefing-only", action="store_true", help="Only generate briefing")
+    parser.add_argument("--ingest-filings", action="store_true", help="Download & index SEC filings for RAG")
+    parser.add_argument("--rag-stats", action="store_true", help="Show vector store statistics")
     parser.add_argument("--stats", action="store_true", help="Show database stats")
     parser.add_argument("--company", type=str, help="Deep dive on a company")
     parser.add_argument("--days", type=int, default=30, help="Lookback period in days")
@@ -163,6 +167,43 @@ def main():
     
     # Always ensure DB exists
     init_db()
+    
+    if args.stats:
+        show_stats()
+        return
+    
+    if args.rag_stats:
+        try:
+            from src.rag import get_rag_stats
+            stats = get_rag_stats()
+            print("\n🧠 Vector Store (RAG) Statistics:")
+            print(f"  Total chunks indexed: {stats.get('total_chunks', 0)}")
+            print(f"  Companies indexed:    {stats.get('companies_indexed', 0)}")
+            if stats.get('company_list'):
+                print(f"  Companies: {', '.join(stats['company_list'])}")
+        except ImportError:
+            print("RAG not available. Run: pip install chromadb edgartools")
+        return
+    
+    if args.ingest_filings:
+        try:
+            from src.rag import ingest_company_filings
+            # Ingest filings for the most important companies
+            priority = [
+                "Kratos Defense", "Rocket Lab", "Palantir",
+                "Lockheed Martin", "Boeing", "Northrop Grumman",
+                "L3Harris", "Leidos", "AeroVironment", "Redwire",
+                "BWX Technologies", "Spire Global", "BlackSky",
+                "General Dynamics", "SAIC",
+            ]
+            print("=" * 60)
+            print("ORBITAL CAPITAL — SEC Filing Ingestion (RAG)")
+            print("=" * 60)
+            ingest_company_filings(priority, form_types=["10-K"])
+        except ImportError:
+            print("RAG dependencies not installed. Run:")
+            print("  pip install chromadb edgartools")
+        return
     
     if args.stats:
         show_stats()

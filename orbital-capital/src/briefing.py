@@ -1,12 +1,10 @@
 """
-Briefing Generator v2
+Briefing Generator v3
 
-UPGRADES FROM v1:
-- Uses computed analytics (trends, cross-source signals) instead of raw dumps
-- Entity resolution applied — Claude sees "SpaceX" not 3 different legal names
-- EDGAR false positives filtered out before reaching Claude
-- Claude interprets pre-computed trends rather than doing math on raw records
-- System prompt updated to leverage analytics layer
+UPGRADES:
+v1: Raw data dump to Claude
+v2: Computed analytics + entity resolution + EDGAR filtering
+v3: RAG integration — Claude can read actual SEC filings for context
 """
 
 import os
@@ -18,6 +16,13 @@ from src.storage import get_connection
 from src.analytics import compute_analytics, format_analytics_for_briefing
 from src.config import BRIEFING_OUTPUT_DIR
 
+# RAG is optional — works without it, better with it
+try:
+    from src.rag import get_company_context, get_rag_stats, CHROMA_AVAILABLE
+    RAG_AVAILABLE = CHROMA_AVAILABLE
+except ImportError:
+    RAG_AVAILABLE = False
+
 
 BRIEFING_SYSTEM_PROMPT = """You are an intelligence analyst specializing in the intersection 
 of U.S. government spending, defense technology, and the commercial space sector.
@@ -28,11 +33,15 @@ You are writing a weekly intelligence briefing for a single reader who:
 - Wants to understand where serious money is actually flowing, not just what's trending
 - Appreciates direct, analytical writing — not marketing or hype
 
-IMPORTANT: You will receive two types of input:
+IMPORTANT: You will receive up to three types of input:
 1. COMPUTED ANALYTICS — pre-calculated numbers, entity-resolved company names, 
-   cross-source signals, and sector breakdowns. TRUST THESE NUMBERS. Do not 
-   re-count or re-calculate. Use them directly.
-2. RAW DATA CONTEXT — supporting detail for specific awards and filings.
+   cross-source signals, and sector breakdowns. TRUST THESE NUMBERS.
+2. FILING INTELLIGENCE (if available) — excerpts from actual SEC 10-K/10-Q filings
+   retrieved via semantic search. Use these to add depth: connect contract awards 
+   to what companies are telling investors about revenue, strategy, risk factors,
+   and growth areas. This is your edge — nobody else is cross-referencing government
+   contract data with filing intelligence automatically.
+3. RAW DATA CONTEXT — supporting detail for specific awards and filings.
 
 Your briefing should be structured as:
 
@@ -80,13 +89,18 @@ def generate_briefing(
     # Also build raw context for supporting detail
     raw_context = _build_raw_context(analytics)
     
-    # Combine analytics + raw data
-    full_context = (
-        f"{analytics_text}\n\n"
-        f"---\n\n"
-        f"## RAW DATA (supporting detail)\n\n"
-        f"{raw_context}"
-    )
+    # RAG: pull relevant filing excerpts for top companies
+    rag_context = ""
+    if RAG_AVAILABLE:
+        rag_context = _build_rag_context(analytics)
+    
+    # Combine analytics + raw data + RAG
+    full_context = f"{analytics_text}\n\n---\n\n"
+    
+    if rag_context:
+        full_context += f"## FILING INTELLIGENCE (from indexed SEC filings via RAG)\n\n{rag_context}\n\n---\n\n"
+    
+    full_context += f"## RAW DATA (supporting detail)\n\n{raw_context}"
     
     if not api_key:
         api_key = os.environ.get("ANTHROPIC_API_KEY")
@@ -102,6 +116,44 @@ def generate_briefing(
     _save_briefing(briefing, period_start, period_end)
     
     return briefing
+
+
+def _build_rag_context(analytics: dict) -> str:
+    """
+    Pull relevant filing excerpts for companies that appeared in 
+    this period's data. This is where RAG makes the briefing smart.
+    """
+    rag_sections = []
+    
+    # Get companies from cross-source signals (highest priority)
+    for signal in analytics.get("cross_source_signals", [])[:5]:
+        company = signal["entity"]
+        # Build a query from what we know about their activity
+        query_parts = [company]
+        if "federal_total" in signal.get("details", {}):
+            query_parts.append("government contracts revenue")
+        context = get_company_context(company, " ".join(query_parts), n_results=3)
+        if context:
+            rag_sections.append(context)
+    
+    # Get context for top recipients not already covered
+    covered = {s["entity"] for s in analytics.get("cross_source_signals", [])}
+    for recipient in analytics.get("top_recipients", [])[:5]:
+        company = recipient["entity"]
+        if company in covered:
+            continue
+        
+        # Use their top award description as query context
+        top_award = recipient.get("top_awards", [{}])[0]
+        description = top_award.get("description", "")
+        context = get_company_context(company, description, n_results=2)
+        if context:
+            rag_sections.append(context)
+    
+    if rag_sections:
+        return "\n\n".join(rag_sections)
+    
+    return ""
 
 
 def _build_raw_context(analytics: dict) -> str:
@@ -178,7 +230,7 @@ def _generate_with_claude(
             f"# Orbital Capital Intelligence Briefing\n"
             f"**Period:** {period_start} to {period_end}\n"
             f"**Generated:** {datetime.now().strftime('%Y-%m-%d %H:%M')}\n"
-            f"**Version:** v2 (entity-resolved, analytics-driven)\n\n"
+            f"**Version:** v3 (entity-resolved, analytics-driven, RAG-enhanced)\n\n"
             f"---\n\n"
         )
         
