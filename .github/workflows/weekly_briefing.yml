@@ -1,0 +1,47 @@
+# .github/workflows/weekly_briefing.yml
+#
+# This runs every Sunday at 8am EST, collects fresh data,
+# and generates a briefing. The briefing is committed back to
+# the repo so you can read it on GitHub or pull it down.
+#
+# To enable: 
+# 1. Push this repo to GitHub
+# 2. Go to Settings > Secrets > Actions
+# 3. Add ANTHROPIC_API_KEY as a secret
+# 4. The workflow will run automatically every Sunday
+
+name: Weekly Intelligence Briefing
+
+on:
+  schedule:
+    - cron: '0 13 * * 0'  # Sunday 8am EST (1pm UTC)
+  workflow_dispatch:  # Allow manual trigger
+
+jobs:
+  generate-briefing:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      
+      - name: Run collection and briefing
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python run.py --days 7
+      
+      - name: Commit briefing
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "Orbital Capital Bot"
+          git add output/ data/
+          git diff --quiet && git diff --staged --quiet || \
+            git commit -m "Weekly briefing $(date +%Y-%m-%d)" && \
+            git push
